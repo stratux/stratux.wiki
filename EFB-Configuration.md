@@ -15,7 +15,6 @@ TODO
 
 # Flymap
 ### Stratux config
-- GDL90 MSL Altitude - enable
 - IP Address - 192.168.1.1
 ### Flymap config
 - Menu -> Flarm, activate Flarm
