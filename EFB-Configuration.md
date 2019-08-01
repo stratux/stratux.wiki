@@ -6,9 +6,11 @@ These settings apply as of 1.5b2-eu009 BETA.
 ### Stratux config
 - GDL90 MSL Altitude - disable
 - IP Address - 192.168.1.1
+- SkyDemon disconnect workaround - enable
 
 ### SkyDemon config
 - Thirdparty devices -> Flarm via Airconnect
+- Alternatively, use GDL90 protocol, but Flarm-NMEA has better support for bearingless targets.
 
 # Foreflight
 TODO
