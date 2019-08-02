@@ -13,7 +13,7 @@ These settings apply as of 1.5b2-eu009 BETA.
 - Alternatively, use GDL90 protocol, but Flarm-NMEA has better support for bearingless targets.
 
 # Foreflight
-TODO
+- GDL90 MSL Altitude - disable
 
 # Flymap
 ### Stratux config
