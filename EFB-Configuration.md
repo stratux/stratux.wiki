@@ -1,6 +1,6 @@
 Stratux Europe Edition supports two different protocols to connect to EFBs: GDL90 and Flarm-NMEA.
 Different EFBs have different qualities in their implementation. This page is intended to provide experiences with different EFBs and how they need to be configured to work as good as possible with Stratux Europe Edition. Other configurations are possible, this is just what experience has shown to work best.
-These settings apply as of 1.5b2-eu009 BETA.
+These settings apply as of 1.5b2-eu010.
 
 # SkyDemon
 ### Stratux config
