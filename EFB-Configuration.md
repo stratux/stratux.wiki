@@ -21,5 +21,8 @@ These settings apply as of 1.5b2-eu010.
 ### Flymap config
 - Menu -> Flarm, activate Flarm
 
+# SkyMap
+TODO
+
 # Garmin Pilot
 not supported
