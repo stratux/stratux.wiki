@@ -22,15 +22,14 @@ These settings apply as of 1.5b2-eu010.
 - Menu -> Flarm, activate Flarm
 
 # Sky-Map
-### Recommended if you don't want to use the AHRS
 - In settings, activate wireless interface
 - Activate traffic warnings
 - Vertical/Horizontal range as desired
 - Use GPS data instedad of internal GPS enabled (recommended for correct relative altitude information)
 - Wireless Interface: stratux
-If you want to use AHRS:
+### If you want to use AHRS:
 - IP Address: udp:4000
-If yo don't care about AHRS, but want a more stable traffic display:
+### If yo don't care about AHRS, but want a more stable traffic display:
 - IP Address 192.168.10.1
 - Password - anything, e.g. 1234 or 1111. Stratux does not verify the password
 
