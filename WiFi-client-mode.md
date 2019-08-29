@@ -63,6 +63,8 @@ iface default inet dhcp
 ```
 If you want to be able to change the hotspot IP/SSID/Password via the web interface in the future, make sure you apply the same to /etc/network/interfaces.template
 
+You can test your configuration using `ifup wlan1` and `ifdown wlan1` commands.
+
 ### Rudimentary automatic host detection (optional)
 As mentioned above, you will have to add the hosts that should receive GDL90 to the static host list in the web interface. This script can in many cases fix this automatically by using the ARP protocol.
 What it does: Check the output of the arp command and write everything to /etc/stratux-static-hosts.conf, which is read by the Stratux service in regular intervals.
