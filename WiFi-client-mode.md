@@ -58,7 +58,7 @@ Now modify /etc/network/interfaces and add a new section for wlan1:
 ```
 allow-hotplug wlan1
 iface wlan1 inet manual
-     wpa-roam /root/scontrol2/wpa_supplicant.conf
+     wpa-roam /root/wpa_supplicant.conf
 iface default inet dhcp
 ```
 If you want to be able to change the hotspot IP/SSID/Password via the web interface in the future, make sure you apply the same to /etc/network/interfaces.template
