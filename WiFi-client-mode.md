@@ -72,7 +72,6 @@ With this, you only need to open the web interface on the device that should rec
 Test it by running it manually on the command line, or run it automatically from /etc/rc.local (by passing the -d parameter for daemon mode) on boot:
 ```
 #!/usr/bin/python
-# apt install nmap first...
 import subprocess 
 import time
 import shutil
