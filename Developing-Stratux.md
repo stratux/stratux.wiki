@@ -23,7 +23,7 @@ Before debugging, please run `stxstop` and `make clean` in the embedded terminal
 ## Local x86 Linux Setup
 First, you need to install and setup go and its dependencies.
 Once done, you can try to build your first X86 version of Stratux. Clone the Stratux repository and run
-`make -f Makefile.x86`. If any errors occur, try to figure them out.
+`sudo make -f Makefile.x86`. If any errors occur, try to figure them out.
 Then run `make -f Makefile.x86 install` to download and install the OpenGliderNet stack for Flarm/FANET/... reception, install the required udev rules, create the stratux.conf file, etc.
 Once everything is running, you might want to install Visual Studio Code and open the Stratux directory in there.
 There are preconfigured build and debug tasks for VSCode in the repository.
