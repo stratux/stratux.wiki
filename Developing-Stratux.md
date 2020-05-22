@@ -18,7 +18,7 @@ Then click `File->Open Folder` and type in `/root/stratux`.
 You should now have the Stratux EU project loaded into VSCode.
 There are preconfigured build an debug tasks in the project which allow you to create a debuggable Stratux build and actually remote-debug it using GDB (sadly, the Go Delve Debugger doesn't work on ARM and lldb seems to be buggy, so only GDB works somewhat).
 The debugging experience is a bit buggy, but better than nothing.
-To get started, you need to install the "Native Debug" extension ("Install on Stratux" while connected via Remote-SSH) and potentially `apt install gdb`.
+To get started, you need to install the "Native Debug" and "Go" extensions ("Install on Stratux" while connected via Remote-SSH) and potentially `apt install gdb`.
 Before debugging, please run `stxstop` and `make clean` in the embedded terminal first, so VSCode can create and run a debug build.
 
 ## Local x86 Linux Setup
