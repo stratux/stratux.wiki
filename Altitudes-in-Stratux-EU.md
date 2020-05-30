@@ -61,3 +61,7 @@ When there are many aircraft around at similar altitudes, it will often be as cl
 After startup, it will usually take a couple of minutes where the altitude will vary a lot (+-1000ft is seen frequently) - but then it should stabilize after a while.
 - It is yet to be determined how the altitude estimation approach works during severe weather conditions, such as thunderstorms, in the vicinity.
 
+Stratux will show the source of your barometric altitude on the GPS/AHRS page:
+- A _red_ ALT indicator means, that there is no pressure altitude source available. This usually happens during startup. when not enough ADS-B targets were received to do an estimation.
+- An _orange_ ALT indicator means that the pressure altitude was estimated by using GPS and the atmospheric information received via ADS-B
+- A _green_ ALT indicator indicates that the reading comes from a pressure sensor (either directly installed or via OGN-Tracker/SoftRF)
