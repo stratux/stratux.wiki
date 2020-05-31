@@ -65,3 +65,6 @@ Stratux will show the source of your barometric altitude on the GPS/AHRS page:
 - A _red_ ALT indicator means, that there is no pressure altitude source available. This usually happens during startup. when not enough ADS-B targets were received to do an estimation.
 - An _orange_ ALT indicator means that the pressure altitude was estimated by using GPS and the atmospheric information received via ADS-B
 - A _green_ ALT indicator indicates that the reading comes from a pressure sensor (either directly installed or via OGN-Tracker/SoftRF)
+
+![grafik](https://user-images.githubusercontent.com/1858945/83350248-2d804380-a33b-11ea-86a7-e532d8207fb8.png)
+![grafik](https://user-images.githubusercontent.com/1858945/83350257-3ffa7d00-a33b-11ea-8f7d-5089be6689f9.png)
