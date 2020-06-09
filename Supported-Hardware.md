@@ -10,8 +10,8 @@ E.g. the "U-Blox GPS" can be replaced with a TTGO T-Beam with SoftRF or ESP32-OG
 | U-Blox based GPS module                                     | Recommended               | Provides high quality positioning. Alternatively, use a different GPS source as described below                                                                                        |
 | Stratux UAT Radio                                           | Optional                  | Can be used for UAT traffic/weather reception, which is not very widespread in Europe                                                                                                  |
 | BMP280 pressure sensor                                      | Optional                  | Can replace the AHRS module if no AHRS or fan control is wanted                                                                                                                        |
-| TTGO T-Motion                                               | Optional                  | Usually preloaded with SoftRF. Can replace the GPS and also send and receive one 868Mhz based protocol, such as OGNTP, PilotAware, ... If equipped with BMP280, can also replace AHRS module for pressure information |
-| TTGO T-Beam                                                 | Optional                  | Same as T-Motion. Additionally, you can flash the ESP32-OGN-Tracker software for even better OGNTP support                                                                             |
+| TTGO T-Motion [aka. SoftRF Dongle]                          | Optional                  | Usually preloaded with SoftRF. Can replace the GPS and also send and receive one 868Mhz based protocol, such as OGNTP, PilotAware, ... If equipped with BMP280, can also replace AHRS module for pressure information |
+| TTGO T-Beam [aka. SoftRF Prime Mark II]                    | Optional                  | Same as T-Motion. Additionally, you can flash the ESP32-OGN-Tracker software for even better OGNTP support                                                                             |
 
 
 
