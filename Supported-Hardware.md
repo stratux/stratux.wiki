@@ -1,6 +1,6 @@
 This table lists hardware that is required or recommended to build a Stratux.
-Note that in some cases, "required" hardware can be replaced with something else that has the same features.
-E.g. the "U-Blox GPS" can be replaced with a TTGO T-Motion with SoftRF firmware.
+Note that in some cases, "recommended" hardware can be replaced with something else that has the same features.
+E.g. the "U-Blox GPS" can be replaced with a TTGO T-Beam with SoftRF or ESP32-OGN-Tracker firmware.
 
 | Hardware                                                    | Priority                  | Purpose                                                                                                                                                                                |
 |-------------------------------------------------------------|---------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
