@@ -5,7 +5,7 @@ E.g. the "U-Blox GPS" can be replaced with a TTGO T-Beam with SoftRF or ESP32-OG
 | Hardware                                                    | Priority                  | Purpose                                                                                                                                                                                |
 |-------------------------------------------------------------|---------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Raspberry PI 3B/3B+/4B                                      | Required                  | Runs the Stratux software                                                                                                                                                              |
-| RTL-SDR dongle (e.g. Stratux v2 radio, NooElect NESDR, ...) | 1 required, 2 recommended | Receives aircraft on ADS-B or 868Mhz protocols (one required for each frequency band)                                                                                                 |
+| RTL-SDR dongle (e.g. Stratux v2 radio, NooElect NESDR, ...) | 1 required, 2 recommended<sup>1</sup> | Receives aircraft on ADS-B or 868Mhz protocols (one required for each frequency band)                                                                                                 |
 | Stratux AHRS module                                         | Recommended               | Serves as a barometric altitude source and brings AHRS functionality and fan speed control                                                                                             |
 | U-Blox based GPS module                                     | Recommended               | Provides high quality positioning. Alternatively, use a different GPS source as described below                                                                                        |
 | Stratux UAT Radio                                           | Optional                  | Can be used for UAT traffic/weather reception, which is not very widespread in Europe                                                                                                  |
@@ -15,3 +15,24 @@ E.g. the "U-Blox GPS" can be replaced with a TTGO T-Beam with SoftRF or ESP32-OG
 
 
 Generally, it is highly recommended to get two RTLSDRs and the AHRS module. As the latter is sometimes hard to get, you might want to consider using a BMP280 sensor instead. Read [here](https://github.com/b3nn0/stratux/wiki/Altitudes-in-Stratux-EU) to find out why a barometric pressure sensor is highly recommended.
+
+<sup>1</sup> Especially for 868Mhz reception, it is crucial that your SDRs are PPM-calibrated. This is usually the case when purchasing SDRs that are advertised as Stratux-compatible. If you are familiar with the Linux/RaspberryPI shell, you can also do the calibration yourself. To do so, connect only one SDR, then connect via SSH and run
+```
+stxstop
+kal -d 0 -s GSM900
+```
+Now wait a bit until you see at least one channel listed and then cancel with Ctrl+C. It will look like this:
+`chan: 3 (935.6MHz - 14.465kHz)  power: 265372.99`
+Now run
+```
+kal -d 0 -c 3
+```
+Where 3 is to be replaced with the respective channel number. After a short while, you should see the PPM correction: `average absolute error: 17.983 ppm`
+To save this correction value, run
+```
+rtl_eeprom -d 0 -s stx:1090:18
+```
+Replace 1090 with 868 or 978 for the respective band and 18 with the (rounded) measured PPM value, then
+```
+stxstart
+```
