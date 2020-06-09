@@ -12,3 +12,6 @@ E.g. the "U-Blox GPS" can be replaced with a TTGO T-Beam with SoftRF or ESP32-OG
 | BMP280 pressure sensor                                      | Optional                  | Can replace the AHRS module if no AHRS or fan control is wanted                                                                                                                        |
 | TTGO T-Motion                                               | Optional                  | Usually preloaded with SoftRF. Can replace the GPS and also send and receive one 868Mhz based protocol, such as OGNTP, PilotAware, ... If equipped with BMP280, can also replace AHRS module for pressure information |
 | TTGO T-Beam                                                 | Optional                  | Same as T-Motion. Additionally, you can flash the ESP32-OGN-Tracker software for even better OGNTP support                                                                             |
+
+
+Generally, it is highly recommended to get two RTLSDRs and the AHRS module. As the latter is sometimes hard to get, you might want to consider using a BMP280 sensor instead. Read [here](https://github.com/b3nn0/stratux/wiki/Altitudes-in-Stratux-EU) to find out why a barometric pressure sensor is highly recommended.
