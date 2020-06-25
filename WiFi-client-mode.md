@@ -1,5 +1,5 @@
 # Warning
-This is only for advanced users with experience on the Linux command line. Do not do this if you are not absolutely aware of what you are doing!
+This is only for advanced users with experience on the Linux command line. Do not do this if you are not absolutely aware of what you are doing! Also, this is written for an older version of Stratux and needs to be adapted accordingly.
 - With this, you will NOT be able to change your IP address on the web interface any more
 - Application expecting Flarm-NMEA on 192.168.1.1 will most likely not be able to connect any more
 - Make sure you do this setup while you are connected to the Pi via an ethernet cable. Otherwise you will lose access to it if things don't work as expected.
