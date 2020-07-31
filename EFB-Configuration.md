@@ -33,5 +33,10 @@ These settings apply as of 1.5b2-eu010.
 - IP Address 192.168.10.1
 - Password - anything, e.g. 1234 or 1111. Stratux does not verify the password
 
+# Airmate (only iOS version!)
+- GDL90 MSL Altitude: disable
+- IP Address: 192.168.10.1
+- SkyDemon disconnect workaround: disable
+
 # Garmin Pilot
-not supported
+not supported. Might work with the Flight Simulator (X-Plane) protocol.
