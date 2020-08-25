@@ -15,8 +15,9 @@ E.g. the "U-Blox GPS" can be replaced with a TTGO T-Beam with SoftRF or ESP32-OG
 | TTGO T-Beam [aka. SoftRF Prime Mark II]                    | Optional                                | Same as T-Motion. Additionally, you can flash the ESP32-OGN-Tracker software for even better OGNTP support                                                                                                                        |
 | CP2102 based USB/Serial adapter                            | Optional                                | Can be used for GDL90 or Flarm-NMEA serial output to a supporting EFIS, see https://github.com/b3nn0/stratux/wiki/Stratux-Serial-output-for-EFIS's-that-support-GDL90-or-Flarm-NMEA-over-serial                                   |
 
-<sup>1</sup> Especially for 868Mhz reception, it is crucial that your SDRs are PPM-calibrated. This is usually the case when purchasing SDRs that are advertised as Stratux-compatible. If you are familiar with the Linux/RaspberryPI shell, you can also do the calibration yourself. To do so, connect only one SDR, then connect via SSH and run
+<sup>1</sup> Especially for 868Mhz reception, it is crucial that your SDRs are PPM-calibrated. This is usually the case when purchasing SDRs that are advertised as Stratux-compatible. If you are familiar with the Linux/RaspberryPI shell, you can also do the calibration yourself. To do so, connect only one SDR, then connect via SSH (`ssh pi@192.168.10.1`, password "raspbian") and run
 ```
+sudo -s
 stxstop
 kal -d 0 -s GSM900
 ```
