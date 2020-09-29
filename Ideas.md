@@ -1,6 +1,6 @@
 These are ideas for features. Should any of you be interested in pursuing any of the feature below, please feel free to do so. 
 
-Kindly edit this wiki if you do come up with any new idea or with a feature!
+**Kindly edit this wiki if you do come up with any idea or if you have developed a new feature!**
 
 I must mention that I am not sure about the feasibility of such ideas.
 
@@ -9,15 +9,6 @@ Apologies if some points have already been discarded or implemented.
 Please, correct me if I wrote something which is not correct.
 
 ***
-
-**Reception, Decoding and Displaying:**
-- diagram containing all the steps the information go through from reception to being displayed/relayed.
-.
-
-**Signals received**
-- Stratux acts in a similar fashion to an OGN ground station, but airborne. 
-- It receives OGN "messages", decodes them locally and merge them into the data output.
-.
 
 **Traffic advisories:**
 - Add support for a mini speaker and output of Radar page sound.
