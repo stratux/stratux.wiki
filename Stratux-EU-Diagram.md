@@ -1,0 +1,1 @@
+![Stratux EU diagram](https://user-images.githubusercontent.com/60190549/94620127-5e06c880-02ae-11eb-87c3-de7dd823e57b.png)
