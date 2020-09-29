@@ -10,7 +10,7 @@ Stratux EU receives data from the following systems:
 * PilotAware
 
 
-Stratux EU acts in a similar fashion to an OGN ground station, but airborne, decoding the "messages" them locally.
+Stratux EU acts in a similar fashion to an OGN ground station, but airborne, decoding the "messages" locally.
 
 "It receives any of the relevant protocols on the 868Mhz band, including everything that OGN receives + FANET + PilotAware."
 
