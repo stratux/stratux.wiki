@@ -4,7 +4,7 @@ Stratux EU receives data from the following systems:
 
 * 1090 MHz ADS-B ES
 
-* 978 MHz UAT ground stations (TIS-B + FIS-B Wx, if enabled, selected regions only, require a 3rd SDR)
+* 978 MHz UAT ground stations (if enabled, TIS-B + FIS-B Wx, selected regions only, require a 3rd SDR)
 
 * OGN
 
