@@ -27,9 +27,12 @@ Please, correct me if I wrote something which is not correct.
 **Stat. page:**
 - Useful/interesting to have access to some graphs regarding the Rpi status, particularly regarding Temperature and fan operation.
 - Something along the line of:
-* [collectd](https://collectd.org/)
-* [ADS-B Receiver](https://github.com/jprochazka/adsb-receiver/wiki/Performance-Graphs)
-* [RPi Monitor](https://github.com/XavierBerger/RPi-Monitor)
+
+  - [collectd](https://collectd.org/)
+
+  - [ADS-B Receiver](https://github.com/jprochazka/adsb-receiver/wiki/Performance-Graphs)
+
+  - [RPi Monitor](https://github.com/XavierBerger/RPi-Monitor)
 .
 
 **Multiple WiFi sticks** - [WiFi client mode](https://github.com/b3nn0/stratux/wiki/WiFi-client-mode)
