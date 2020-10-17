@@ -4,15 +4,15 @@ Stratux EU receives data from the following systems:
 
 * 1090 MHz ADS-B ES
 
-* 978 MHz UAT ground stations (TIS-B + FIS-B Wx, if enabled, US only, require a 3rd SDR)
+* 978 MHz UAT ground stations (TIS-B + FIS-B Wx, if enabled, selected regions only, require a 3rd SDR)
 
 * OGN
 
-Stratux EU acts in a similar fashion to an OGN ground station, but airborne, decoding the "messages" locally.
+For the 868Mhz segment, Stratux EU acts in a similar fashion to an OGN ground station, but airborne, decoding the "messages" locally.
 
-It receives any of the relevant protocols on the 868Mhz band, including everything that OGN receives.
+It receives any of the relevant protocols on 868Mhz, including everything that OGN receives.
 
-Also see the OGN project page for more details.
+See the OGN project page for more details.
 
 No use of OGN-R is made.
 
