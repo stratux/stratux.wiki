@@ -13,26 +13,27 @@ Please, correct me if I wrote something which is not correct.
 **Traffic advisories:**
 - Add support for a mini speaker and output of Radar page sound.
 - Add support for a [mini display](https://flarm.com/wp-content/uploads/2016/07/PowerFLARM-Portable-ADS-B.jpg)  /   [led indicator](https://flarm.com/wp-content/uploads/2017/08/flarm-igc-enl.jpg) much like a FLARM [Or just use a SoftRF SkyView].
+
 .
 
 **Shutdown & Reboot:**
 - support for a physical push switch (not to cut power, but to issue the shutdown command)
+
 .
 
 **Explanation/Help menus**
 - Improve explanation/help menus, especially regarding EU-specific functions and toggle buttons action.
 - what are those sources marked with only a letter "e"?
+
 .
 
 **Stat. page:**
 - Useful/interesting to have access to some graphs regarding the Rpi status, particularly regarding Temperature and fan operation.
 - Something along the line of:
-
   - [collectd](https://collectd.org/)
-
   - [ADS-B Receiver](https://github.com/jprochazka/adsb-receiver/wiki/Performance-Graphs)
-
   - [RPi Monitor](https://github.com/XavierBerger/RPi-Monitor)
+
 .
 
 **Multiple WiFi sticks** - [WiFi client mode](https://github.com/b3nn0/stratux/wiki/WiFi-client-mode)
