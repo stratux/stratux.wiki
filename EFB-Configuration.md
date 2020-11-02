@@ -42,5 +42,12 @@ These settings apply as of 1.5b2-eu010.
 - ADS-B Receiver: config should be automatic, Display FLARM traffic: off
 - GPS Source: Stratux
 
+# VFRnav version 3
+Settings -> FLAM, ADSB-IN config -> Select Stratux and enter WIFI network
+Pretty good Stratux support. Data is also read from Stratux Webservice, so for example CPU temperature is available in VFRnav settings. 
+
+# easyVFR 3
+Stratux is supported via GDL90 protocol. 
+
 # Garmin Pilot
 not supported. Might work with the Flight Simulator (X-Plane) protocol.
