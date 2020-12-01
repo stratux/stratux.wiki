@@ -23,4 +23,4 @@ If there is a device in there that looks like this: https://www.amazon.com/Strat
 you have the US version. If both of the RF dongles look the same, you have the European version.
 
 ### Potential upgrades
-See "Potential upgrades" section of the build 2. The device you have is equivalent to what is described in build 2.
+See "Potential upgrades" section of the [build 2](https://github.com/b3nn0/stratux/wiki/Build-example-2:-For-the-advanced). The device you have is equivalent to what is described there.
