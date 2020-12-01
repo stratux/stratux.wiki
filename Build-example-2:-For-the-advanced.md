@@ -17,4 +17,4 @@ This build is equivalent to the pre-built units/kits that are available in Europ
 | TODO | 1xUblox 8 USB GPS | Many internal and external options available. For this built, we used a Stratux GPYes
 | TODO | 2xRTLSDR Dongle | Recommended: Stratux V2 SDR or Nooelec Nano 3, but any RTLSDR dongle should do. They are often offered in pairs already.
 
-TODO: screws, antennas, micro USB cable, powerbank, optional stuff (AHRS, Baro, ..)
+TODO: screws, antennas, micro USB cable, powerbank, optional stuff (AHRS, Baro, ..), Heatsinks
