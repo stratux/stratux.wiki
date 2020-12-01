@@ -16,7 +16,7 @@ Compare it to a computer, where you would usually plug in all devices that suit 
 And just like a computer, you can always upgrade your Stratux down the line with more components.
 
 This page shows three common ways that will bring you to a Stratux device in a common configuration.
-The first two give you basic traffic reception capabilities, the third one also gives you transmission capabilities, so other aircraft get warned about your presence.
+The first two give you basic traffic reception capabilities, the third one also gives you transmission capabilities, so other aircraft get warned about your presence. This is especially useful if you often fly aircraft that are not ADS-B-out equipped.
 
 [Build example 1: For the not so tech savvy: A pre built unit or kit from e.g. Amazon](https://github.com/b3nn0/stratux/wiki/Build-example-1:-For-the-not-so-tech-savvy:-A-pre-built-unit-or-kit-from-e.g.-Amazon)
 
