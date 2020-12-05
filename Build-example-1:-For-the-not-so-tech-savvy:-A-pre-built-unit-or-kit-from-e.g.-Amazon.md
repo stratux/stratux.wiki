@@ -23,7 +23,7 @@ If there is a device in there that looks like this: https://www.amazon.com/Strat
 you have the US version. If both of the RF dongles look the same, you have the European version.
 
 ### Installing Stratux EU
-The US version comes with the US software as well. The European version comes with Stratux EU preinstalled, but you might still want to upgrade to the latest version.
+The US version comes with the US software as well. The European version usually comes with Stratux EU preinstalled, but you might still want to upgrade to the latest version.
 You can download the latest version of Stratux EU here: https://github.com/b3nn0/stratux/releases
 There are several guides on Youtube on how to flash the software. See e.g. here: https://www.youtube.com/watch?v=fybcsuOBf5g
 
