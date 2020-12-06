@@ -60,7 +60,7 @@ Now connect the antennas to the appropriate sides and close the case with the M2
 
 ### 4. Software
 You can download the latest version of Stratux EU here: https://github.com/b3nn0/stratux/releases
-There are several guides on Youtube on how to flash the software. See e.g. here: https://www.youtube.com/watch?v=fJmMdIvb8zE
+There are several guides on Youtube on how to flash the software. See e.g. here: https://www.youtube.com/watch?v=fJmMdIvb8zE.
 Of course, make sure to use the image of the EU version, not the US version shown in the video.
 
 After you have flashed the software onto the Micro SD, put it into your Stratux and you are good to go.
