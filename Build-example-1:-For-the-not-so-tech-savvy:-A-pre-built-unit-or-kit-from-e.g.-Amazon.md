@@ -1,5 +1,3 @@
-# WORK IN PROGRESS
-
 This is probably the simplest, but also least flexible solution to get you started.
 
 ### What it can do for you
