@@ -5,6 +5,10 @@ This is probably the simplest, but also least flexible solution to get you start
 - Receive 868Mhz targets (OGN) and forward them to the EFB of your choice
 - Optional: provide AHRS, barometric pressure, fan control
 
+
+### What it will look like
+<img src="https://user-images.githubusercontent.com/1858945/101287701-2e19fb00-37f2-11eb-955f-cfeb6963c59e.png" width="450"/>
+
 ### How to get it
 Pre-built kits or pre-built Stratux units usually come in two different version.
 - The US version that comes with a 1090 Mhz SDR and the UAT Radio
