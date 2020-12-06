@@ -7,7 +7,7 @@ And just like a computer, you can always upgrade your Stratux down the line with
 This page shows three common ways that will bring you to a Stratux device in a common configuration.
 The first two give you basic traffic reception capabilities, the third one also gives you transmission capabilities, so other aircraft get warned about your presence. This is especially useful if you often fly aircraft that are not ADS-B-out equipped.
 
-Building a Stratux is typically fairly easy. Only build 3 requires some minor soldering. Build 1 and 2 are "plug and play", build 3 requires some very light soldering.
+Building a Stratux is typically fairly easy. Only build 3 requires some minor soldering. Build 1 and 2 are "plug and play".
 
 [Build example 1: For the not so tech savvy: A pre built unit or kit from e.g. Amazon](https://github.com/b3nn0/stratux/wiki/Build-example-1:-For-the-not-so-tech-savvy:-A-pre-built-unit-or-kit-from-e.g.-Amazon)
 
