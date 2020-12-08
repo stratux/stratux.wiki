@@ -50,7 +50,9 @@ Mount the fan to the lid. We recommend to mount it as an _exhaust_ fan so that f
 <img src="https://user-images.githubusercontent.com/1858945/101277120-5eda4000-37b2-11eb-8611-cb44465fa5ab.jpg" width="350"/>
 
 ### 3. Preparation of the base
-Use the M2.5x5 screws to mount the RaspberryPI, and screw in the two SMA cables to the side "wings"
+Use the M2.5x5 screws to mount the RaspberryPI, and screw in the two SMA cables to the side "wings".\
+Try to not bend the SMA antenna cables too much. They are a bit fragile and can break.
+
 
 <img src="https://user-images.githubusercontent.com/1858945/101277171-d5773d80-37b2-11eb-9cc6-599214976f2b.jpg" width="350"/>
 
