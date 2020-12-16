@@ -6,7 +6,7 @@ There are two major firmwares that are useful to use in combination with Stratux
 | | SoftRF | OGN-Tracker | Notes
 |--|--|--|--
 RX Capabilities | Choose one of Legacy, FANET, PilotAware, OGNTP | OGNTP | This assists the 868Mhz SDR. Range of the T-Beam is quite limited, so this is not an important factor for Stratux
-TX Capabilities | Choose one of Legacy, FANET, PilotAware, OGNTP | OGNTP and PilotAware in parallel
+TX Capabilities | Choose one of Legacy, FANET, PilotAware, OGNTP | OGNTP, FANET and PilotAware in parallel
 GPS Capabilities | 1 Hz, static configuration | 10 Hz, free configuration | This is especially important for AHRS. Using 1Hz SoftRF will drastically decrease AHRS performance in Stratux. Additionally, Stratux can configure the OGN-Tracker to use all major satellite systems if the hardware supports it (GPS+Glonass+Galileo including SBAS).
 Stratux support  | Limited, Stratux uses GPS Data and received traffic | Extendend, Stratux web interface allows configuration of OGN Tracker (device address, transmitted pilot name, aircraft type, ...), Stratux will automatically exclude your ID from traffic reports, etc.
 
