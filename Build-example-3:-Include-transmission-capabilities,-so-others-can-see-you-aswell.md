@@ -98,7 +98,7 @@ Of course, make sure to use the image of the EU version, not the US version show
 After you have flashed the software onto the Micro SD, put it into your Stratux and you are good to go.
 Boot up your Stratux and it will create a WiFi hotspot called "stratux" for you.
 Connect to it, and then open http://192.168.10.1 in your browser to get started.
-If you T-Beam is running the OGN Tracker firmware, you should be able to remotely configure it form the Stratux web interface.
+If your T-Beam is running the OGN Tracker firmware, you should be able to remotely configure it form the Stratux web interface.
 
 
 
