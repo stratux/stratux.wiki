@@ -30,6 +30,7 @@ Check which version of the T-Beam you have.On the front side of the PCB, there s
 ```sudo /root/stratux/ogn/install-ogntracker-firmware-pi.sh``` \
 If you have an older version, use this command: \
 ```sudo /root/stratux/ogn/install-ogntracker-firmware-pi.sh 0.7```
+6. Unplug the T-Beam and plug it back in (or unplug the Stratux and plug it back in. But the T-Beam should lose power once to ensure correct initialization)
 
 
 ### Flashing from Linux
