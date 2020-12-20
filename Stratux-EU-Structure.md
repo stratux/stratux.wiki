@@ -14,6 +14,6 @@ It receives any of the relevant protocols on 868Mhz, including everything that O
 
 See the OGN project page for more details.
 
-No use of OGN-R is made.
+While PilotAware's OGN-R system can be used as an additional source (if your Stratux also transmits PilotAware), it is not the primary means of reception.
 
 ![Stratux EU diagram - v2](https://user-images.githubusercontent.com/60190549/94661904-f1201c80-0307-11eb-9d8d-3af2020583a8.png)
