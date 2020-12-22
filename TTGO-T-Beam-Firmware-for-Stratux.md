@@ -56,4 +56,4 @@ If you have an older version, use this command: \
 You can now unplug your T-Beam and connect it to your Stratux.
 
 # Installing/Updating SoftRF
-Refer to [here](https://github.com/lyusupov/SoftRF/releases) and [here](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/README.md#esp32) for downloads and flashing instructions. 
+Refer to [here](https://github.com/lyusupov/SoftRF/releases) and [here](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/README.md#esp32) for downloads and flashing instructions (section ESP32 is relevant for the T-Beam). 
