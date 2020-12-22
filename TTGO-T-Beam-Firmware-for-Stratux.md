@@ -16,7 +16,7 @@ SoftRF usually comes preinstalled on your T-Beam, but you might still want to co
 
 # Installing/Updating OGN-Tracker Firmware
 As of Stratux Europe Edition version eu022, we provide pre-built OGN-Tracker firmware binaries with each Stratux release.
-Check which version of the T-Beam you have.On the front side of the PCB, there should be a small text, e.g. TT22_V1.1 or TT22_V07. Verify which version you have before flashing any firmware!
+Before proceeding, please check which version of the T-Beam you have. On the front side of the PCB, there should be a small text, e.g. TT22_V1.1 or TT22_V07. Verify which version you have before flashing any firmware!
 
 ### Flashing directly from your Stratux
 **Important:** This process only works if you have installed Stratux EU version eu022 or later by flashing the image to the SD card. It will not work if you have upgraded from an older version of Stratux EU via an update-***.sh file!
