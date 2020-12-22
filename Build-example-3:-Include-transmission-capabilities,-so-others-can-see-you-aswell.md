@@ -1,6 +1,3 @@
-# WORK IN PROGRESS! <br/> THIS BUILD IS STILL WORK IN PROGRESS! THE SOFTWARE IS NOT YET FINISHED AND NOT ALL DETAILS OF THE HARDWARE ARE FIXED YET!
-
-
 This build is similar to the pre-built units/kits that are available in Europe, with potentially some slightly different hardware choices in the details.
 However, instead of the U-Blox GPS, it uses a TTGO T-Beam, which has a GPS on board and also provides transmission capabilities
 
