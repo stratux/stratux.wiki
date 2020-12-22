@@ -1,5 +1,3 @@
-# WORK IN PROGRESS! THIS ARTICLE IS NOT FINISHED YET / NOT ALL FEATURES MENTIONED HERE ARE IMPLEMENTED YET
-
 # Firmware choices
 There are two major firmwares that are useful to use in combination with Stratux, which offer different advantages: [SoftRF](https://github.com/lyusupov/SoftRF) and [OGN-Tracker](https://github.com/pjalocha/esp32-ogn-tracker).
 
