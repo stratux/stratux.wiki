@@ -38,7 +38,7 @@ After desoldering, make sure that the remains of the solder don't stand up too f
 
 <img src="https://user-images.githubusercontent.com/1858945/101278671-55a2a080-37bd-11eb-8dd2-4f07b5ab22e2.jpg" width="350"/><img src="https://user-images.githubusercontent.com/1858945/101278699-9d292c80-37bd-11eb-88dd-88b834cdfab7.jpg" width="350"/>
 
-Now connect the T-Beam to your PC via Micro-USB to flash the firmware of choice. For information about firmware choice, and how to flash it, see [here](https://github.com/b3nn0/stratux/wiki/TTGO-T-Beam-Firmware-for-Stratux).
+Now connect the T-Beam to your PC via Micro-USB to flash the firmware of choice. For information about firmware choice, and how to flash it, see [here](https://github.com/b3nn0/stratux/wiki/TTGO-T-Beam-Firmware-for-Stratux). You can also skip this step and flash the firmware later directly from your Stratux. Read the linked article and decide for yourself.
 
 
 ### 2. Preparation of the lid
