@@ -7,6 +7,12 @@ However, instead of the U-Blox GPS, it uses a TTGO T-Beam, which has a GPS on bo
 - Transmit on one or multiple 868Mhz based protocols, depending on firmware and configuration
 - Optional: provide AHRS, barometric pressure, fan control
 
+## Transmission on 868MHz
+- the default OGN-Tracker build transmits OGN-Tracker (868.2/868.4MHz) and PilotAware (868.525MHz) protocols
+- PilotAware transmission makes the Stratux visible to aircrafts equipped with PilotAware, like Rosette box
+- in near future: FANET protocol (LoRa 868.2MHz) could be transmitted as well thus aircraft would become visible to paragliders
+- 868MHz transmission makes the aircraft visible to OGN network: all ground receivers can receive OGN-Tracker, those with updated software can receive PilotAware and FANET as well
+- Visibility through TheThingNetwork is operational but requires WITH_LORAWAN compile switch to build and a registration on the TTN, which for now can only be doen through the OGN Team, please contact them if you want to try it: contact@glidernet.org
 
 ## What it will look like
 <img src="https://user-images.githubusercontent.com/1858945/101278361-170be680-37bb-11eb-961b-8f22219afcf9.jpg" width="400"/>
