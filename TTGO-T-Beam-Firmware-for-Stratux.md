@@ -10,6 +10,7 @@ Stratux support  | Limited, Stratux uses GPS Data and received traffic | Extende
 
 \
 For use with Stratux, we recommend OGN-Tracker firmware, as it is well integrated and doesn't break the AHRS functionality (Note: You CAN NOT verify this on the ground. The GPS is mainly a factor for AHRS when airborne. On the ground, all looks good, but in the air, the 1Hz GPS configuration of SoftRF will not be enough).
+Additionally, OGN-Tracker gives you the advantage that it will always transmit PilotAware on the side, which makes PilotAware base stations potentially uplink Mlatted Mode-S traffic positions to your Stratux.
 
 SoftRF usually comes preinstalled on your T-Beam, but you might still want to consider updating the firmware - see below.
 
