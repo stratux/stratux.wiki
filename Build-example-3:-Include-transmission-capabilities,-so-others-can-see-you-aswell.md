@@ -40,7 +40,8 @@ You can either use a cigaret lighter adapter, or a power bank, depending on your
 ## Assembly
 ### 1. Preparation of the TTGO T-Beam
 To save space, we have decided to slightly modify the T-Beam to remove the 18650 battery holder, as it serves no purpose in the Stratux and only wastes space.
-Therefore, desolder the battery holder with a soldering iron and remove it. If you don't have a soldering iron, some careful force and a side cutter might do the job as well.
+Therefore, first **make sure that your T-Beam works properly** by plugging it in and checking of the SoftRF Hotspot comes up, potentially check that it sends serial GPS data via USB if you know how.
+Then desolder the battery holder with a soldering iron and remove it. If you don't have a soldering iron, some careful force and a side cutter might do the job as well.
 After desoldering, make sure that the remains of the solder don't stand up too far from the PCB (<1.3mm). If needed, try to flatten them a bit with the soldering iron.
 
 <img src="https://user-images.githubusercontent.com/1858945/101278671-55a2a080-37bd-11eb-8dd2-4f07b5ab22e2.jpg" width="350"/><img src="https://user-images.githubusercontent.com/1858945/101278699-9d292c80-37bd-11eb-88dd-88b834cdfab7.jpg" width="350"/>
