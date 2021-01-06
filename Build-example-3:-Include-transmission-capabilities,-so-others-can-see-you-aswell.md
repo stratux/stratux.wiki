@@ -39,9 +39,14 @@ You can either use a cigaret lighter adapter, or a power bank, depending on your
 
 ## Assembly
 ### 1. Preparation of the TTGO T-Beam
+First, **make sure that your T-Beam works properly**. Dead on arrival devices are not uncommon with cheap headware components.
+Power it up and make sure it creates a hotspot SoftRF-xxxxx. Connect to it (password 12345678) and head over to http://192.168.1.1.
+A status page should come up. Place your T-Beam at a location where it should be able to get a decent GPS fix for a while and check the status page and make sure it is able to get a fix.
+If any of the points don't work, you might want to contact the seller.
+You might also want to connect the T-Beam to your PC and check with a serial port reader (e.g. putty) that GPS NMEA sentences are received from the T-Beam (baud 38400).
+<br><br>
 To save space, we have decided to slightly modify the T-Beam to remove the 18650 battery holder, as it serves no purpose in the Stratux and only wastes space.
-Therefore, first **make sure that your T-Beam works properly** by plugging it in and checking of the SoftRF Hotspot comes up, potentially check that it sends serial GPS data via USB if you know how.
-Then desolder the battery holder with a soldering iron and remove it. If you don't have a soldering iron, some careful force and a side cutter might do the job as well.
+Desolder the battery holder with a soldering iron and remove it. If you don't have a soldering iron, some careful force and a side cutter might do the job as well.
 After desoldering, make sure that the remains of the solder don't stand up too far from the PCB (<1.3mm). If needed, try to flatten them a bit with the soldering iron.
 
 <img src="https://user-images.githubusercontent.com/1858945/101278671-55a2a080-37bd-11eb-8dd2-4f07b5ab22e2.jpg" width="350"/><img src="https://user-images.githubusercontent.com/1858945/101278699-9d292c80-37bd-11eb-88dd-88b834cdfab7.jpg" width="350"/>
