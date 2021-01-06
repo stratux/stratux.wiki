@@ -41,7 +41,7 @@ You can either use a cigaret lighter adapter, or a power bank, depending on your
 ### 1. Preparation of the TTGO T-Beam
 First, **make sure that your T-Beam works properly**. Dead on arrival devices are not uncommon with cheap headware components.
 Power it up and make sure it creates a hotspot SoftRF-xxxxx. Connect to it (password 12345678) and head over to http://192.168.1.1.
-A status page should come up. Place your T-Beam at a location where it should be able to get a decent GPS fix for a while and check the status page and make sure it is able to get a fix.
+A status page should come up. Place your T-Beam at a location where it should be able to get a decent GPS fix for a while and check the status page and make sure it is able to get a fix - there were a few reported cases with faulty GPS antennas.
 If any of the points don't work, you might want to contact the seller.
 You might also want to connect the T-Beam to your PC and check with a serial port reader (e.g. putty) that GPS NMEA sentences are received from the T-Beam (baud 38400).
 <br><br>
