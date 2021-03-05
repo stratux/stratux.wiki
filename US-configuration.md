@@ -1,1 +1,3 @@
-# here are the necessary changes for using the Europe Edition in the US
+default setup for Europe Edition:
+
+![](/Users/stefan/Desktop/1614779358915.png)
