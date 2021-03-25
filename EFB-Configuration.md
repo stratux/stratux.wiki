@@ -1,19 +1,29 @@
-Stratux Europe Edition supports two different protocols to connect to EFBs: GDL90 and Flarm-NMEA.
+Stratux Europe Edition supports two different protocols to connect to EFBs: GDL90 and FLARM-NMEA.
 Different EFBs have different qualities in their implementation. This page is intended to provide experiences with different EFBs and how they need to be configured to work as good as possible with Stratux Europe Edition. Other configurations are possible, this is just what experience has shown to work best.
 These settings apply as of 1.5b2-eu010.
 
-# SkyDemon
+# SkyDemon, using FLARM-NMEA protocol
+### Stratux config
+- SkyDemon disconnect workaround - enable
+- IP Address - 192.168.1.1
+### SkyDemon config
+- Settings / Third-Party Devices enable "FLARM with Air Connect"
+- Go Flying / Use FLARM with Air Connect
+
+# SkyDemon, using GDL90 protocol
+- less recommended as FLARM-NMEA has better support for bearingless targets
 ### Stratux config
 - GDL90 MSL Altitude - disable
-- IP Address - 192.168.1.1
 - SkyDemon disconnect workaround - enable
-
+- IP Address - 192.168.10.1
 ### SkyDemon config
-- Thirdparty devices -> Flarm via Airconnect
-- Alternatively, use GDL90 protocol, but Flarm-NMEA has better support for bearingless targets.
+- Settings / Third-Party Devices: enable "GDL90 Compatible Device" 
+- Go Flying / Use GDL90 Compatible Device
 
 # Foreflight
 - GDL90 MSL Altitude - disable
+- IP Address - 192.168.10.1
+- optional: GDL90 bearingless target circle emulation - enable
 
 # Flymap
 ### Stratux config
@@ -35,9 +45,8 @@ These settings apply as of 1.5b2-eu010.
 
 # Airmate (only iOS version!)
 ### Stratux Config
-- GDL90 MSL Altitude: disable
+- GDL90 MSL Altitude - disable
 - IP Address: 192.168.10.1
-- SkyDemon disconnect workaround: disable
 ### Airmate Config
 - ADS-B Receiver: config should be automatic, Display FLARM traffic: off
 - GPS Source: Stratux
@@ -48,6 +57,12 @@ Pretty good Stratux support. Data is also read from Stratux Webservice, so for e
 
 # easyVFR 3
 Stratux is supported via GDL90 protocol. 
+
+# easyVFR 4
+### Stratux config
+- GDL90 MSL Altitude - disable
+### easyVFR 4 config
+- automatically detects and selects Stratux when connected
 
 # Garmin Pilot
 not supported. Might work with the Flight Simulator (X-Plane) protocol.
