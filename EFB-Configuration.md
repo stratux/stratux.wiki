@@ -13,7 +13,7 @@ These settings apply as of 1.5b2-eu010.
 # SkyDemon, using GDL90 protocol
 - less recommended as FLARM-NMEA has better support for bearingless targets
 ### Stratux config
-- GDL90 MSL Altitude - disable
+- GDL90: Use MSL instead of HAE - disable
 - SkyDemon disconnect workaround - enable
 - IP Address - 192.168.10.1
 ### SkyDemon config
@@ -21,7 +21,7 @@ These settings apply as of 1.5b2-eu010.
 - Go Flying / Use GDL90 Compatible Device
 
 # Foreflight
-- GDL90 MSL Altitude - disable
+- GDL90: Use MSL instead of HAE - disable
 - IP Address - 192.168.10.1
 - optional: GDL90 bearingless target circle emulation - enable
 
@@ -45,7 +45,7 @@ These settings apply as of 1.5b2-eu010.
 
 # Airmate (only iOS version!)
 ### Stratux Config
-- GDL90 MSL Altitude - disable
+- GDL90: Use MSL instead of HAE - disable
 - IP Address: 192.168.10.1
 ### Airmate Config
 - ADS-B Receiver: config should be automatic, Display FLARM traffic: off
@@ -55,12 +55,15 @@ These settings apply as of 1.5b2-eu010.
 Settings -> FLAM, ADSB-IN config -> Select Stratux and enter WIFI network
 Pretty good Stratux support. Data is also read from Stratux Webservice, so for example CPU temperature is available in VFRnav settings. 
 
-# easyVFR 3
-Stratux is supported via GDL90 protocol. 
-
-# easyVFR 4
+# easyVFR 3, using GDL90 protocol
 ### Stratux config
-- GDL90 MSL Altitude - disable
+- GDL90: Use MSL instead of HAE - disable
+### easyVFR 3 config
+- tbd.
+
+# easyVFR 4, using GDL90 protocol
+### Stratux config
+- GDL90: Use MSL instead of HAE - disable
 ### easyVFR 4 config
 - automatically detects and selects Stratux when connected
 
