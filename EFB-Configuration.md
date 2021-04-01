@@ -15,7 +15,7 @@ These settings apply as of 1.5b2-eu010.
 ### Stratux config
 - GDL90: Use MSL instead of HAE - disable
 - SkyDemon disconnect workaround - enable
-- IP Address - 192.168.10.1
+- IP Address - 192.168.10.1 or 192.168.1.1
 ### SkyDemon config
 - Settings / Third-Party Devices: enable "GDL90 Compatible Device" 
 - Go Flying / Use GDL90 Compatible Device
