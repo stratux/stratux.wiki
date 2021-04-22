@@ -67,5 +67,10 @@ Pretty good Stratux support. Data is also read from Stratux Webservice, so for e
 ### easyVFR 4 config
 - automatically detects and selects Stratux when connected
 
+# Enroute, using FLARM/NMEA
+### Enroute config
+- automatically detects Stratux when connected to Stratux WLAN. Status of connection is shown in Main Menu. 
+
+
 # Garmin Pilot
 not supported. Might work with the Flight Simulator (X-Plane) protocol.
