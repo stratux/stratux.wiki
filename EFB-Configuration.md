@@ -6,8 +6,8 @@ These settings apply as of 1.5b2-eu010.
 ### Stratux config
 - SkyDemon disconnect workaround - enable
 - IP Address - 192.168.1.1
-### SkyDemon config
-- Settings / Third-Party Devices enable "FLARM with Air Connect"
+### SkyDemon config (as of SkyDemon version 3.15.3)
+- Settings / Third-Party Devices enable "FLARM Devices / FLARM with Air Connect" or "FLARM Devices / Air Avionics AT-1"
 - Go Flying / Use FLARM with Air Connect
 
 # SkyDemon, using GDL90 protocol
