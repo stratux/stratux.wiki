@@ -15,6 +15,7 @@ These settings apply as of 1.5b2-eu010.
 ### Stratux config
 - SkyDemon disconnect workaround - enable
 - IP Address - 192.168.10.1 or 192.168.1.1
+- optional: GDL90 bearingless target circle emulation - enable
 ### SkyDemon config
 - Settings -> Third-Party Devices: enable "GDL90 Compatible Device" 
 - Go Flying -> Use GDL90 Compatible Device
@@ -29,17 +30,22 @@ These settings apply as of 1.5b2-eu010.
 ### Flymap config
 - Menu -> Flarm, activate Flarm
 
-# Sky-Map
-- In settings, activate wireless interface
-- Activate traffic warnings
-- Vertical/Horizontal range as desired
-- Use GPS data instedad of internal GPS enabled (recommended for correct relative altitude information)
-- Wireless Interface: stratux
-### If you want to use AHRS:
-- IP Address: udp:4000
-### If yo don't care about AHRS, but want a more stable traffic display:
-- IP Address 192.168.10.1
-- Password - anything, e.g. 1234 or 1111. Stratux does not verify the password
+# Sky-Map, using FLARM-NMEA protocol (strongly recommended for the time being)
+### Stratux config
+- IP Address - 192.168.1.1
+### Sky-Map config
+- Setup -> Wireless Interface Setup -> IP: 192.168.1.1, Port 2000, no Password, use GPS data instead of internal GPS (recommended for correct relative altitude information)
+- Setup -> Activate FLARM/ADSB traffic display
+- Setup -> Vertical/Horizontal range as desired
+
+# Sky-Map, using GDL90 protocol (in case you want to use AHRS, not recommended because of incorrect GDL90 implementation in Sky-Map)
+### Stratux config
+- IP Address - 192.168.10.1
+- optional: GDL90 bearingless target circle emulation - enable
+### Sky-Map config
+- Setup -> Wireless Interface Setup -> IP: 192.168.10.1, Port 4000, no Password, use GPS data instead of internal GPS (recommended for correct relative altitude information)
+- Setup -> Activate FLARM/ADSB traffic display
+- Setup -> Vertical/Horizontal range as desired
 
 # Airmate (only iOS version!)
 ### Stratux Config
