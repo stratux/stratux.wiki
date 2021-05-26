@@ -30,20 +30,20 @@ These settings apply as of 1.5b2-eu010.
 ### Flymap config
 - Menu -> Flarm, activate Flarm
 
-# Sky-Map, using FLARM-NMEA protocol (strongly recommended for the time being)
+# Sky-Map, using FLARM-NMEA protocol (recommended as FLARM-NMEA has better support for bearingless targets)
 ### Stratux config
 - IP Address - 192.168.1.1
 ### Sky-Map config
-- Setup -> Wireless Interface Setup -> IP: 192.168.1.1, Port 2000, no Password, use GPS data instead of internal GPS (recommended for correct relative altitude information)
+- Setup -> Wireless Interface Setup -> Device -> "Air Traffic AT-1", no Password, use GPS data instead of internal GPS (recommended for correct relative altitude information)
 - Setup -> Activate FLARM/ADSB traffic display
 - Setup -> Vertical/Horizontal range as desired
 
-# Sky-Map, using GDL90 protocol (in case you want to use AHRS, not recommended because of incorrect GDL90 implementation in Sky-Map)
+# Sky-Map, using GDL90 protocol (in case you want to use AHRS)
 ### Stratux config
-- IP Address - 192.168.10.1
+- IP Address - 192.168.10.1 or 192.168.1.1
 - optional: GDL90 bearingless target circle emulation - enable
 ### Sky-Map config
-- Setup -> Wireless Interface Setup -> IP: 192.168.10.1, Port 4000, no Password, use GPS data instead of internal GPS (recommended for correct relative altitude information)
+- Setup -> Wireless Interface Setup -> -> Device -> "Stratux", no Password, use GPS data instead of internal GPS (recommended for correct relative altitude information)
 - Setup -> Activate FLARM/ADSB traffic display
 - Setup -> Vertical/Horizontal range as desired
 
