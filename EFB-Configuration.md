@@ -20,17 +20,18 @@ These settings apply as of 1.5b2-eu010.
 - Settings -> Third-Party Devices: enable "GDL90 Compatible Device" 
 - Go Flying -> Use GDL90 Compatible Device
 
-# Foreflight
+# Foreflight, using GDL90 protocol
 - IP Address - 192.168.10.1
 - optional: GDL90 bearingless target circle emulation - enable
 
-# Flymap
+# Flymap, using FLARM-NMEA protocol
 ### Stratux config
 - IP Address - 192.168.1.1
 ### Flymap config
 - Menu -> Flarm, activate Flarm
 
-# Sky-Map, using FLARM-NMEA protocol (recommended as FLARM-NMEA has better support for bearingless targets)
+# Sky-Map, using FLARM-NMEA protocol
+## (recommended as FLARM-NMEA has better support for bearingless targets)
 ### Stratux config
 - IP Address - 192.168.1.1
 ### Sky-Map config
@@ -38,16 +39,17 @@ These settings apply as of 1.5b2-eu010.
 - Setup -> Activate FLARM/ADSB traffic display
 - Setup -> Vertical/Horizontal range as desired
 
-# Sky-Map, using GDL90 protocol (in case you want to use AHRS)
+# Sky-Map, using GDL90 protocol
+## (in case you want to use AHRS, less recommended because of incorrect GDL90 implementation)
 ### Stratux config
 - IP Address - 192.168.10.1 or 192.168.1.1
 - optional: GDL90 bearingless target circle emulation - enable
 ### Sky-Map config
-- Setup -> Wireless Interface Setup -> -> Device -> "Stratux", no Password, use GPS data instead of internal GPS (recommended for correct relative altitude information)
+- Setup -> Wireless Interface Setup -> Device -> "Stratux", no Password, use GPS data instead of internal GPS (recommended for correct relative altitude information)
 - Setup -> Activate FLARM/ADSB traffic display
 - Setup -> Vertical/Horizontal range as desired
 
-# Airmate (only iOS version!)
+# Airmate (only iOS version!), using GDL90 protocol
 ### Stratux Config
 - IP Address: 192.168.10.1
 ### Airmate Config
@@ -55,13 +57,13 @@ These settings apply as of 1.5b2-eu010.
 - GPS Source: Stratux
 
 # VFRnav version 3
-Settings -> FLAM, ADSB-IN config -> Select Stratux and enter WIFI network
+Settings -> FLARM, ADSB-IN config -> Select Stratux and enter WIFI network
 Pretty good Stratux support. Data is also read from Stratux Webservice, so for example CPU temperature is available in VFRnav settings. 
 
 # easyVFR, using GDL90 protocol
 - automatically detects and selects Stratux when connected
 
-# Enroute, using FLARM/NMEA
+# Enroute, using FLARM-NMEA protocol
 - automatically detects Stratux when connected to Stratux WLAN, status of connection is shown in Main Menu
 
 # Garmin Pilot
