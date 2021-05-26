@@ -7,21 +7,19 @@ These settings apply as of 1.5b2-eu010.
 - SkyDemon disconnect workaround - enable
 - IP Address - 192.168.1.1
 ### SkyDemon config (as of SkyDemon version 3.15.3)
-- Settings / Third-Party Devices enable "FLARM Devices / FLARM with Air Connect" or "FLARM Devices / Air Avionics AT-1"
-- Go Flying / Use FLARM with Air Connect
+- Settings -> Third-Party Devices: enable "FLARM Devices -> FLARM with Air Connect" or "FLARM Devices -> Air Avionics AT-1"
+- Go Flying -> Use FLARM with Air Connect or Go Flying -> Use Air Avionics AT-1
 
 # SkyDemon, using GDL90 protocol
 - less recommended as FLARM-NMEA has better support for bearingless targets
 ### Stratux config
-- GDL90: Use MSL instead of HAE - disable
 - SkyDemon disconnect workaround - enable
 - IP Address - 192.168.10.1 or 192.168.1.1
 ### SkyDemon config
-- Settings / Third-Party Devices: enable "GDL90 Compatible Device" 
-- Go Flying / Use GDL90 Compatible Device
+- Settings -> Third-Party Devices: enable "GDL90 Compatible Device" 
+- Go Flying -> Use GDL90 Compatible Device
 
 # Foreflight
-- GDL90: Use MSL instead of HAE - disable
 - IP Address - 192.168.10.1
 - optional: GDL90 bearingless target circle emulation - enable
 
@@ -45,7 +43,6 @@ These settings apply as of 1.5b2-eu010.
 
 # Airmate (only iOS version!)
 ### Stratux Config
-- GDL90: Use MSL instead of HAE - disable
 - IP Address: 192.168.10.1
 ### Airmate Config
 - ADS-B Receiver: config should be automatic, Display FLARM traffic: off
@@ -55,22 +52,11 @@ These settings apply as of 1.5b2-eu010.
 Settings -> FLAM, ADSB-IN config -> Select Stratux and enter WIFI network
 Pretty good Stratux support. Data is also read from Stratux Webservice, so for example CPU temperature is available in VFRnav settings. 
 
-# easyVFR 3, using GDL90 protocol
-### Stratux config
-- GDL90: Use MSL instead of HAE - disable
-### easyVFR 3 config
-- tbd.
-
-# easyVFR 4, using GDL90 protocol
-### Stratux config
-- GDL90: Use MSL instead of HAE - disable
-### easyVFR 4 config
+# easyVFR, using GDL90 protocol
 - automatically detects and selects Stratux when connected
 
 # Enroute, using FLARM/NMEA
-### Enroute config
-- automatically detects Stratux when connected to Stratux WLAN. Status of connection is shown in Main Menu. 
-
+- automatically detects Stratux when connected to Stratux WLAN, status of connection is shown in Main Menu
 
 # Garmin Pilot
 not supported. Might work with the Flight Simulator (X-Plane) protocol.
