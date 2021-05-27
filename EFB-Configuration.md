@@ -31,7 +31,7 @@ These settings apply as of 1.5b2-eu010.
 - Menu -> Flarm, activate Flarm
 
 # Sky-Map, using FLARM-NMEA protocol
-## (recommended as FLARM-NMEA has better support for bearingless targets)
+- recommended as FLARM-NMEA has better support for bearingless targets
 ### Stratux config
 - IP Address - 192.168.1.1
 ### Sky-Map config
@@ -40,7 +40,7 @@ These settings apply as of 1.5b2-eu010.
 - Setup -> Vertical/Horizontal range as desired
 
 # Sky-Map, using GDL90 protocol
-## (in case you want to use AHRS, less recommended because of incorrect GDL90 implementation)
+- recommended in case you want to use AHRS (but only supports bearingless target circle emulation)
 ### Stratux config
 - IP Address - 192.168.10.1 or 192.168.1.1
 - optional: GDL90 bearingless target circle emulation - enable
