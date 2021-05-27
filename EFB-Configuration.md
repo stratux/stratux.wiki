@@ -1,6 +1,7 @@
-**Stratux Europe Edition** supports two different protocols to connect to EFBs:
+**Stratux Europe Edition** simultaneously supports three different protocols to connect to EFBs or Flight Simulators:
 * **GDL90** (Stratux will send unicast to all connected DHCP clients, using UDP Port 4000)
 * **FLARM-NMEA** (EFB initiates the connection, using TCP Port 2000)
+* **Flight Simulator (X-Plane)**
 
 Different EFBs have different qualities in their implementation. This page is intended to provide experiences with different EFBs and how they need to be configured to work as good as possible with **Stratux Europe Edition**. Other configurations are possible, this is just what experience has shown to work best.
 
@@ -11,8 +12,8 @@ These settings apply as of 1.5b2-eu010.
 - SkyDemon disconnect workaround - enable
 - IP Address - 192.168.1.1
 ### SkyDemon config (as of SkyDemon version 3.15.3)
-- Settings -> Third-Party Devices: enable "FLARM Devices -> FLARM with Air Connect" or "FLARM Devices -> Air Avionics AT-1"
-- Go Flying -> Use FLARM with Air Connect or Go Flying -> Use Air Avionics AT-1
+- Settings -> Third-Party Devices: enable FLARM Devices -> "Air Avionics AT-1"
+- Go Flying -> Use "Air Avionics AT-1"
 
 # SkyDemon, using GDL90 protocol
 - less recommended as FLARM-NMEA has better support for bearingless targets
@@ -22,7 +23,7 @@ These settings apply as of 1.5b2-eu010.
 - optional: GDL90 bearingless target circle emulation - enable
 ### SkyDemon config
 - Settings -> Third-Party Devices: enable "GDL90 Compatible Device" 
-- Go Flying -> Use GDL90 Compatible Device
+- Go Flying -> Use "GDL90 Compatible Device"
 
 # Foreflight, using GDL90 protocol
 - IP Address - 192.168.10.1
