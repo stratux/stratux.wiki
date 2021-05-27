@@ -1,5 +1,9 @@
-Stratux Europe Edition supports two different protocols to connect to EFBs: GDL90 and FLARM-NMEA.
-Different EFBs have different qualities in their implementation. This page is intended to provide experiences with different EFBs and how they need to be configured to work as good as possible with Stratux Europe Edition. Other configurations are possible, this is just what experience has shown to work best.
+**Stratux Europe Edition** supports two different protocols to connect to EFBs:
+* **GDL90** (Stratux will send unicast to all connected DHCP clients, using UDP Port 4000)
+* **FLARM-NMEA** (EFB initiates the connection, using TCP Port 2000)
+
+Different EFBs have different qualities in their implementation. This page is intended to provide experiences with different EFBs and how they need to be configured to work as good as possible with **Stratux Europe Edition**. Other configurations are possible, this is just what experience has shown to work best.
+
 These settings apply as of 1.5b2-eu010.
 
 # SkyDemon, using FLARM-NMEA protocol
@@ -30,22 +34,22 @@ These settings apply as of 1.5b2-eu010.
 ### Flymap config
 - Menu -> Flarm, activate Flarm
 
+# Sky-Map, using GDL90 protocol
+- recommended as it supports AHRS and bearingless targets (Sky-Map is displaying them seamlessly as a full circle)
+### Stratux config
+- IP Address - 192.168.10.1
+- optional: GDL90 bearingless target circle emulation - enable
+### Sky-Map config
+- Setup -> Wireless Interface Setup -> Device -> "Stratux", no Password, use GPS data instead of internal GPS (recommended for correct relative altitude information)
+- Setup -> Activate FLARM/ADSB traffic display
+- Setup -> Vertical/Horizontal range as desired
+
 # Sky-Map, using FLARM-NMEA protocol
-- recommended as FLARM-NMEA has better support for bearingless targets
+- no AHRS support
 ### Stratux config
 - IP Address - 192.168.1.1
 ### Sky-Map config
 - Setup -> Wireless Interface Setup -> Device -> "Air Traffic AT-1", no Password, use GPS data instead of internal GPS (recommended for correct relative altitude information)
-- Setup -> Activate FLARM/ADSB traffic display
-- Setup -> Vertical/Horizontal range as desired
-
-# Sky-Map, using GDL90 protocol
-- recommended in case you want to use AHRS (but only supports bearingless target circle emulation)
-### Stratux config
-- IP Address - 192.168.10.1 or 192.168.1.1
-- optional: GDL90 bearingless target circle emulation - enable
-### Sky-Map config
-- Setup -> Wireless Interface Setup -> Device -> "Stratux", no Password, use GPS data instead of internal GPS (recommended for correct relative altitude information)
 - Setup -> Activate FLARM/ADSB traffic display
 - Setup -> Vertical/Horizontal range as desired
 
