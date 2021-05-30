@@ -1,0 +1,21 @@
+The Map page on the Stratux web interface allows online maps, as well as a low-resolution OpenStreetMap layer, which ships directly with the Stratux image.
+As of Stratux EU version 025, you can additionally install more mapdata. We offer pre-prepared map packs:
+- OpenFlightMaps Europe (not all countries yet) (~700 MiB)
+- VFR Sectional Charts US (~4.9 GiB)
+
+Please not that these maps only exist for the looks and a quick overview. they **MAY NOT BE USED FOR NAVIGATION**. The map files are not updated on a regular basis!
+
+# Installing one of the provided map packs
+1. Connect your Stratux to the internet
+2. Use ssh to connect to the Stratux (username: pi, password: raspberry). Then run these commands:
+```
+sudo -s
+cd /opt/stratux/mapdata
+./download_mapdata.sh
+```
+You will now be asked which map packs you want to download. When done, refresh the map page on your Stratux and you should see the new layers being offered in the layer chooser.
+
+# Installing additional/custom map packs
+Stratux uses the very common "mbtiles" format to store map data. There are a lot of sources for prebuilt mbtiles archives.
+If you have such an archive, simply place them in the directory `/opt/stratux/mapdata` and Stratux should automatically pick them up.
+You can of course also build your own archives, but that's a more advanced topic that you will have to figure out yourself.
