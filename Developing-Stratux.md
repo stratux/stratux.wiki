@@ -9,22 +9,28 @@ You basically have two choices.
 Working remotely on a pi can also be done from Windows and has the advantage of full hardware support (e.g. AHRS module, which can't be plugged into your PC).
 Working locally on a Linux machine is a bit harder to set up and requires some creativity, but is much faster and more comfortable when doing basic work that doesn't rely on AHRS/Baro stuff.
 
+As of Stratux-EU 025, we recommend working remotely on the Pi, preferably a Pi4.
+
 ## Remote Setup
-To work remotely on the PI, first, connect to it via Putty/SSH and set a root password. After connecting, type
-`sudo passwd` and set your desired password.
+To work remotely on the PI, first, **make sure your Stratux is connected to the internet**, then connect to it via Putty/SSH and set a root password (`sudo passwd`).
+Now clone the Stratux repository:
+```
+sudo -s
+cd /root
+git clone --recursive https://github.com/b3nn0/stratux.git
+```
 Afterwards, install Visual Studio Code on your PC, and additionally install and configure the VSCode Remote-SSH Extension: https://code.visualstudio.com/docs/remote/ssh
 When done, connect to the RPi as root via Visual Studio Code.
 Then click `File->Open Folder` and type in `/root/stratux`.
 You should now have the Stratux EU project loaded into VSCode.
-There are preconfigured build an debug tasks in the project which allow you to create a debuggable Stratux build and actually remote-debug it using GDB (sadly, the Go Delve Debugger doesn't work on ARM and lldb seems to be buggy, so only GDB works somewhat).
-The debugging experience is a bit buggy, but better than nothing.
-To get started, you need to install the "Native Debug" and "Go" extensions ("Install on Stratux" while connected via Remote-SSH) and potentially `apt install gdb`.
-Before debugging, please run `stxstop` and `make clean` in the embedded terminal first, so VSCode can create and run a debug build.
+There are preconfigured build an debug tasks in the project which allow you to create a debuggable Stratux build and remote-debug it in VSCode.
+To get started, you need to install the "Go" extensions ("Install on Stratux" while connected via Remote-SSH).
+The extension will ask you to install several tools (including delve if you want to debug). Go ahead and do so.
+Before debugging, run `stxstop` to stop the already running stratux service.
 
 ## Local x86 Linux Setup
 First, you need to install and setup go and its dependencies.
-Once done, you can try to build your first X86 version of Stratux. Clone the Stratux repository and run
-`sudo make -f Makefile.x86`. If any errors occur, try to figure them out.
-Then run `make -f Makefile.x86 install` to download and install the OpenGliderNet stack for Flarm/FANET/... reception, install the required udev rules, create the stratux.conf file, etc.
+Once done, you can try to build your first X86 version of Stratux. Clone the Stratux repository and run `make`.
+To make everything work, you will also have to run `sudo make install`, so that Stratux can find the OGN decoder, dump1090, etc. This will also install Stratux service files and udev rules. If you don't want that, you can instead run `make optinstall` to only install the stuff that resides in `/opt/stratux`.
 Once everything is running, you might want to install Visual Studio Code and open the Stratux directory in there.
 There are preconfigured build and debug tasks for VSCode in the repository.
