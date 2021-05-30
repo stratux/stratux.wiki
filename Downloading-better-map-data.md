@@ -14,6 +14,8 @@ cd /opt/stratux/mapdata
 ./download_mapdata.sh
 ```
 You will now be asked which map packs you want to download. When done, refresh the map page on your Stratux and you should see the new layers being offered in the layer chooser.
+![grafik](https://user-images.githubusercontent.com/1858945/120117243-6d674a00-c18c-11eb-89bd-298dd55293d4.png)
+
 
 # Installing additional/custom map packs
 Stratux uses the very common "mbtiles" format to store map data. There are a lot of sources for prebuilt mbtiles archives.
