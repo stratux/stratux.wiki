@@ -1,3 +1,7 @@
+The EU version is almost a complete superset of the US version. If you are flying in the US, you might still want to use the EU version as it contains a lot of new features and bug fixes.
+The only thing that is missing is support for OLED displays.
+For use in the US, you will want to change the configuration on the web interface:
+
 default setup for Europe Edition (Hardware Settings):
 * 978 MHz = off
 * 1090 MHz = on
@@ -10,4 +14,4 @@ setup for US:
 
 Note: this disables OGN traffic reception (rarely used in US) but enables 978 UAT reception instead
 
-A ready-to-use pre-configured image for US can be found here: [v1.6r1-eu023-us](https://github.com/cyoung/stratux/releases/tag/v1.6r1-eu023-us)
+A ready-to-use pre-configured image for US can be found here (although it is a slightly older version): [v1.6r1-eu023-us](https://github.com/cyoung/stratux/releases/tag/v1.6r1-eu023-us)
