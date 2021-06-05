@@ -20,15 +20,15 @@ As of Stratux Europe Edition version eu022, we provide pre-built OGN-Tracker fir
 Before proceeding, please check which version of the T-Beam you have. On the front side of the PCB, there should be a small text, e.g. TT22_V1.1 or TT22_V07. Verify which version you have before flashing any firmware!
 
 ### Flashing directly from your Stratux
-**Important:** This process only works if you have installed Stratux EU version eu022 or later by flashing the image to the SD card. It will not work if you have upgraded from an older version of Stratux EU via an update-***.sh file!
+**Important:** This process only works if you have installed Stratux EU version eu025 or later.
 1. Plug the T-Beam into one of your Stratux USB Ports via a Micro-USB cable
 2. Download `putty` to your PC and connect it to the Stratux WiFi
 3. Use putty to connect to your Stratux (by default, connect to 192.168.10.1 in putty)
 4. When promted for login data, enter "pi" as a login name and "raspberry" as the password
 5. You should now see a promt like `pi@raspberrypi:~$`. If you have a T-Beam 1.0 or newer, type in this command: \
-```sudo /root/stratux/ogn/install-ogntracker-firmware-pi.sh``` \
+```sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh``` \
 If you have an older version, use this command: \
-```sudo /root/stratux/ogn/install-ogntracker-firmware-pi.sh 0.7```
+```sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh 0.7```
 6. Once the process has finished, unplug the T-Beam and plug it back in (or unplug the Stratux and plug it back in. But the T-Beam should lose power once to ensure correct initialization)
 
 
