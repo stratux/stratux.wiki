@@ -14,6 +14,9 @@ cd /opt/stratux/mapdata
 ./download_mapdata.sh
 ```
 You will now be asked which map packs you want to download. When done, refresh the map page on your Stratux and you should see the new layers being offered in the layer chooser.
+If you receive errors about not having an internet connection, even though you connected the LAN cable, run
+`sudo dhclient eth0` to make sure your Pi receives an IP Address from your router - it sometimes doesn't seem to do that by itself.
+
 ![grafik](https://user-images.githubusercontent.com/1858945/120117243-6d674a00-c18c-11eb-89bd-298dd55293d4.png)
 
 
