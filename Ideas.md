@@ -18,6 +18,7 @@ Please, correct me if I wrote something which is not correct.
 
 **Shutdown & Reboot:**
 - support for a physical push switch (not to cut power, but to issue the shutdown command)
+- please [see the following](https://github.com/alexanderdross/stratux/wiki/physical-shutdown-switch-for-Stratux-Flarm)
 
 .
 
