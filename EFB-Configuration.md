@@ -65,18 +65,27 @@ These settings apply as of 1.5b2-eu010.
 Settings -> FLARM, ADSB-IN config -> Select Stratux and enter WIFI network
 Pretty good Stratux support. Data is also read from Stratux Webservice, so for example CPU temperature is available in VFRnav settings. 
 
-# EasyVFR4, using GDL90 protocol
+# EasyVFR3 and EasyVFR4, using GDL90 protocol
 ### Stratux Config
 - IP Address: 192.168.10.1 or 192.168.1.1
+### EasyVFR3 Config
+- Settings -> GDL90 Settings -> Use GDL90
+- Settings -> GDL90 Settings -> Use GDL90 GPS as EasyVFR GPS: On
+- Settings -> GDL90 Settings -> Use GDL90 GPS as AHRS (optionally)
 ### EasyVFR4 Config
-- Location (GPS) source: Automatic
+- Configuration -> System -> Location (GPS) source: Automatic
 - automatically detects and selects Stratux when connected
 
-# EasyVFR4, using FLARM-NMEA protocol
+# EasyVFR3 and EasyVFR4, using FLARM-NMEA protocol
 ### Stratux Config
 - IP Address: 192.168.1.1
+### EasyVFR3 Config
+- Settings -> FLARM Settings -> Use FLARM
+- Settings -> FLARM Settings -> WiFly IP Address: 192.168.1.1
+- Settings -> FLARM Settings -> WiFly Port: 2000
+- Settings -> FLARM Settings -> Use FLARM GPS as EasyVFR GPS: On
 ### EasyVFR4 Config
-- Location (GPS) source: FLARM (TCP)
+- Configuration -> System -> Location (GPS) source: FLARM (TCP)
 
 # Enroute, using FLARM-NMEA protocol
 - automatically detects Stratux when connected to Stratux WLAN, status of connection is shown in Main Menu
