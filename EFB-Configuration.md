@@ -66,7 +66,17 @@ Settings -> FLARM, ADSB-IN config -> Select Stratux and enter WIFI network
 Pretty good Stratux support. Data is also read from Stratux Webservice, so for example CPU temperature is available in VFRnav settings. 
 
 # easyVFR, using GDL90 protocol
+### Stratux Config
+- IP Address: 192.168.10.1 or 192.168.1.1
+### easyVFR Config
+- Location (GPS) source: Automatic
 - automatically detects and selects Stratux when connected
+
+# easyVFR, using FLARM-NMEA protocol
+### Stratux Config
+- IP Address: 192.168.1.1
+### easyVFR Config
+- Location (GPS) source: FLARM (TCP)
 
 # Enroute, using FLARM-NMEA protocol
 - automatically detects Stratux when connected to Stratux WLAN, status of connection is shown in Main Menu
