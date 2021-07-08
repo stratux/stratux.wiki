@@ -3,7 +3,7 @@ As of Stratux EU version 025, you can additionally install more mapdata. We offe
 - OpenFlightMaps Europe (not all countries yet) (~700 MiB)
 - VFR Sectional Charts US (~4.9 GiB)
 
-Please not that these maps only exist for the looks and a quick overview. they **MAY NOT BE USED FOR NAVIGATION**. The map files are not updated on a regular basis!
+Please not that these maps only exist for the looks and a quick overview. they **MAY NOT BE USED FOR NAVIGATION**. The map files are **not updated on a regular basis!**
 
 # Installing one of the provided map packs
 1. Connect your Stratux to the internet
