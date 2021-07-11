@@ -7,13 +7,13 @@ Different EFBs have different qualities in their implementation. This page is in
 
 These settings apply as of 1.5b2-eu010.
 
-# SkyDemon, using FLARM-NMEA protocol
+# SkyDemon, using FLARM-NMEA protocol (recommended)
 ### Stratux config
-- SkyDemon disconnect workaround - enable
+- SkyDemon disconnect workaround - doesn't matter - only affects GDL90
 - IP Address - 192.168.1.1
 ### SkyDemon config (as of SkyDemon version 3.15.3)
-- Settings -> Third-Party Devices: enable FLARM Devices -> "Air Avionics AT-1"
-- Go Flying -> Use "Air Avionics AT-1"
+- Settings -> Third-Party Devices: enable FLARM Devices -> "Air Avionics AT-1" or "FLARM via Airconnect"
+- Go Flying -> Use "Air Avionics AT-1" or "FLARM via Airconnect"
 
 # SkyDemon, using GDL90 protocol
 - less recommended as FLARM-NMEA has better support for bearingless targets
