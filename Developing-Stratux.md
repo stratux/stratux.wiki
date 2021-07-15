@@ -28,6 +28,8 @@ To get started, you need to install the "Go" extensions ("Install on Stratux" wh
 The extension will ask you to install several tools (including delve if you want to debug). Go ahead and do so.
 Before debugging, run `stxstop` to stop the already running stratux service.
 
+There is also a makefile in the repository, so `make && make install && stxrestart` would be a simple way to build, install and start.
+
 ## Local x86 Linux Setup
 First, you need to install and setup go and its dependencies.
 Once done, you can try to build your first X86 version of Stratux. Clone the Stratux repository and run `make`.
