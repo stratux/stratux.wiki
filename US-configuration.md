@@ -14,5 +14,5 @@ setup for US:
 
 Note: this disables OGN traffic reception (rarely used in US) but enables 978 UAT reception instead
 
-A ready-to-use pre-configured image for US can be found here (although it is a slightly older version): [v1.6r1-eu023-us](https://github.com/cyoung/stratux/releases/tag/v1.6r1-eu023-us).
-Note that this version is just the EU version with the above settings changed. So if you want to be up to date, the EU version is still recommended.
+As of version eu026, we also provide a ready-to-use pre-configured image for US. Typically, it is also uploaded to the cyoung/stratux releases page, but usually that comes a bit later.
+Note that this version is just the EU version with the above settings changed.
