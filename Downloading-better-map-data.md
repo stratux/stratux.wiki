@@ -7,10 +7,10 @@ Please not that these maps only exist for the looks and a quick overview. they *
 
 # Installing one of the provided map packs
 1. Connect your Stratux to the internet
-2. Use ssh to connect to the Stratux (username: pi, password: raspberry). Then run these commands:
+2. Use ssh to connect to the Stratux (username: pi, password: raspberry). Then run these commands (Note: this has changed slightly in version eu026):
 ```
 sudo -s
-cd /opt/stratux/mapdata
+cd /overlay/robase/opt/stratux/mapdata
 ./download_mapdata.sh
 ```
 You will now be asked which map packs you want to download. When done, refresh the map page on your Stratux and you should see the new layers being offered in the layer chooser.
@@ -22,5 +22,8 @@ If you receive errors about not having an internet connection, even though you c
 
 # Installing additional/custom map packs
 Stratux uses the very common "mbtiles" format to store map data. There are a lot of sources for prebuilt mbtiles archives.
-If you have such an archive, simply place them in the directory `/opt/stratux/mapdata` and Stratux should automatically pick them up.
+If you have such an archive, simply place them in the directory `/overlay/robase/opt/stratux/mapdata` and Stratux should automatically pick them up.
+
+**IMPORTANT**: As of version eu026, you will first have to either enable "Persistent logging" in the web interface, or run "overlayctl unlock" to make sure this directory is writable.
+
 You can of course also build your own archives, but that's a more advanced topic that you will have to figure out yourself.
