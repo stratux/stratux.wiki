@@ -12,7 +12,9 @@ Working locally on a Linux machine is a bit harder to set up and requires some c
 As of Stratux-EU 025, we recommend working remotely on the Pi, preferably a Pi4.
 
 ## Remote Setup
-To work remotely on the PI, first, **make sure your Stratux is connected to the internet**, then connect to it via Putty/SSH and set a root password (`sudo passwd`).
+To work remotely on the PI, first, **make sure your Stratux is connected to the internet**. You will also have to **Enable persistent logging on the web interface** to make sure that the file system of the PI is writable.
+
+Then connect to it via Putty/SSH and set a root password (`sudo passwd`).
 Now clone the Stratux repository:
 ```
 sudo -s
