@@ -12,7 +12,7 @@ This is probably the simplest, but also least flexible solution to get you start
 ### How to get it
 Pre-built kits or pre-built Stratux units usually come in two different version.
 - The US version that comes with a 1090 Mhz SDR and the UAT Radio
-- The European version (as sold by "BL1" on Amazon).
+- The European version (e.g. sold by Drossair).
 
 The European version is ready to use for Stratux Europe Edition and - as far as I know - comes preinstalled with it.
 You don't need to do anything at all.
