@@ -13,7 +13,7 @@ Building a Stratux is typically fairly easy. Only build 3 requires some minor so
 
 [Build example 2: For the advanced](https://github.com/b3nn0/stratux/wiki/Build-example-2:-For-the-advanced)
 
-[Build example 3: Include transmission capabilities, so others can see you aswell  (WORK IN PROGRESS)](https://github.com/b3nn0/stratux/wiki/Build-example-3:-Include-transmission-capabilities,-so-others-can-see-you-aswell)
+[Build example 3: Include transmission capabilities, so others can see you aswell](https://github.com/b3nn0/stratux/wiki/Build-example-3:-Include-transmission-capabilities,-so-others-can-see-you-aswell)
 
 
 ### Other options
