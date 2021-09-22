@@ -115,6 +115,6 @@ If your T-Beam is running the OGN Tracker firmware, you should be able to remote
 
 ### 5. Possible extensions
 - You can add a Stratux AHRS module to get a barometric altitude (i.e. more precise relative traffic altitudes) and AHRS data (TODO: no guide yet)
-- You can add a BMP280 breakout board to get barometric altitude (TODO: no guide yet)
+- You can add a BMP280 breakout board to get barometric altitude, see [here](https://github.com/b3nn0/stratux/wiki/Pressure-Sensor-(BMP280))
 - You can add a GY91 board to get AHRS (TODO: no guide yet)
 - You can add a serial adapter to connect to devices that only support serial traffic data: https://github.com/b3nn0/stratux/wiki/Stratux-Serial-output-for-EFIS's-that-support-GDL90-or-Flarm-NMEA-over-serial
