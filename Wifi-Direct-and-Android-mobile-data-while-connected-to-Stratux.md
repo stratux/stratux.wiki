@@ -13,3 +13,7 @@ Go to your Android Wifi settings and find some extended menu - found somewhere e
 There should be a menu point called Wifi-Direct. Click on it and you will see the Stratux with your selected name. Click on that and enter your pin to connect.
 Note that compared to normal Wifi, this does not auto connect. You will have to go into this menu every time you want to connect to your Stratux.<br/>
 However, you can be connected to mobile data at the same time (or even to a second, normal Wifi network, as long as it uses a different IP range).
+
+# IMPORTANT
+Due to a bug, Wifi-Direct wouldn't come up after a reboot in Version EU026. This will be fixed in the next version.
+As a workaround, please enable "Persistent Logging" in the web interface, reboot, and enable Wifi-Direct afterwards. It will work fine then.
