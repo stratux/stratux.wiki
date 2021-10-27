@@ -16,7 +16,7 @@ To work remotely on the PI, first, **make sure your Stratux is connected to the 
 
 Then connect to it via Putty/SSH and set a root password (`sudo passwd`).
 Now clone the Stratux repository and install some dependencies/go:
-```
+```bash
 sudo -s
 cd /root
 git clone --recursive https://github.com/b3nn0/stratux.git
@@ -24,8 +24,8 @@ git clone --recursive https://github.com/b3nn0/stratux.git
 # As of version eu027, you will also have to install some dependencies:
 apt install build-essential
 wget https://golang.org/dl/go1.17.1.linux-arm64.tar.gz
-tar xzf go1.17.1.linux-arm64.tar.gz # as of version eu027
-rm go1.17.1.linux-arm64.tar.gz # as of version eu027
+tar xzf go1.17.1.linux-arm64.tar.gz
+rm go1.17.1.linux-arm64.tar.gz
 ```
 Afterwards, install Visual Studio Code on your PC, and additionally install and configure the VSCode Remote-SSH Extension: https://code.visualstudio.com/docs/remote/ssh
 When done, connect to the RPi as root via Visual Studio Code.
