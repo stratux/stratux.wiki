@@ -46,7 +46,6 @@ These settings apply as of 1.5b2-eu010.
 - Setup -> Vertical/Horizontal range as desired
 
 # Sky-Map, using FLARM-NMEA protocol
-- no AHRS support
 ### Stratux config
 - IP Address - 192.168.1.1
 ### Sky-Map config
