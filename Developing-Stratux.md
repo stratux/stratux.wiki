@@ -20,8 +20,6 @@ Now clone the Stratux repository and install some dependencies/go:
 sudo -s
 cd /root
 git clone --recursive https://github.com/b3nn0/stratux.git
-
-# As of version eu027, you will also have to install some dependencies:
 apt install build-essential
 wget https://golang.org/dl/go1.17.1.linux-arm64.tar.gz
 tar xzf go1.17.1.linux-arm64.tar.gz
