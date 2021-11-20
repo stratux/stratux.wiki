@@ -15,5 +15,4 @@ Note that compared to normal Wifi, this does not auto connect. You will have to 
 However, you can be connected to mobile data at the same time (or even to a second, normal Wifi network, as long as it uses a different IP range).
 
 # IMPORTANT
-Due to a bug, Wifi-Direct wouldn't come up after a reboot in Version EU026. This will be fixed in the next version.
-As a workaround, please enable "Persistent Logging" in the web interface, reboot, and enable Wifi-Direct afterwards. It will work fine then.
+Due to a bug, Wifi-Direct wouldn't come up after a reboot in Version EU026. This will be fixed in the next version. Please upgrade to eu027.
