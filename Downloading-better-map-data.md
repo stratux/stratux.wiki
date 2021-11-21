@@ -25,5 +25,6 @@ Stratux uses the very common "mbtiles" format to store map data. There are a lot
 If you have such an archive, simply place them in the directory `/overlay/robase/opt/stratux/mapdata` and Stratux should automatically pick them up.
 
 **IMPORTANT**: As of version eu026, you will first have to either enable "Persistent logging" in the web interface, or run "overlayctl unlock" to make sure this directory is writable.
+![enable persistent logging first](https://dross.net/aviation/wp-content/uploads/2021/10/Stratux-persistent-logging.jpg)
 
 You can of course also build your own archives, but that's a more advanced topic that you will have to figure out yourself.
