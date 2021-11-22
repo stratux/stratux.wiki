@@ -1,7 +1,7 @@
 Stratux EU knows three modes for Wifi:
 - Classic Wifi AP (default)
 - Wifi Direct
-- AP+Client
+- AP+Client (experimental)
 
 For many users, the AP mode is working just fine.
 If, however, you are on Android and would like to use mobile data while connected to your Stratux, Wifi Direct might be the better option. It's not super convenient, but it does the job.
