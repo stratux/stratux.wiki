@@ -10,7 +10,7 @@ GND to GND
 SCL to SCL
 SDA to SDA
 ```
-There are [also pre-built adapter boards](https://dross.net/aviation/shop/category/modify-stratux-flarm/) available on the internet, that allow you to solder the breakoutboard directly on the board without having to use jumper cables.
+
 
 ## TTGO T-Beam (ESP32)
 
