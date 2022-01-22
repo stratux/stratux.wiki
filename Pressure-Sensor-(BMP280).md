@@ -11,6 +11,8 @@ SCL to SCL
 SDA to SDA
 ```
 
+There are also pre-built adapter boards available on the internet, that allow you to solder the breakoutboard directly on the board without having to use jumper cables.
+
 
 ## TTGO T-Beam (ESP32)
 
