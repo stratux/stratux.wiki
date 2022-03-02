@@ -53,6 +53,16 @@ After desoldering, make sure that the remains of the solder don't stand up too f
 
 Now connect the T-Beam to your PC via Micro-USB to flash the firmware of choice. For information about firmware choice, and how to flash it, see [here](https://github.com/b3nn0/stratux/wiki/TTGO-T-Beam-Firmware-for-Stratux). You can also skip this step and flash the firmware later directly from your Stratux. Read the linked article and decide for yourself.
 
+***
+It is also possible to ask the seller LilyGo for a custom version of the [NEO M8N T-Beam](https://s.click.aliexpress.com/e/_Acsvkd) at zero additional costs:
+* to change the current IPEX connector used for the 868MHz antenna to an SMA connector, add the following comment to your order "DZ338, change to SMA connector". T-Beam will then look like the below.
+* also the battery holder as well as the tiny ceramic GPS antenna can be removed by the factory. Just add "remove ceramic GPS antenna, no battery holder", and the previously explained soldering part becomes obsolete.
+
+![NEO M8N T-Beam version with SMA connector - instead of IPEX](https://download.alexanderdross.com/LilyGo-T-Beam-M8N-With_SMA-connector.jpg)
+***
+
+
+
 
 ### 2. Preparation of the lid
 Mount the fan to the lid. We recommend to mount it as an _exhaust_ fan so that fresh air can be sucked in from the other side of the case to cool the RTLSDR modules
