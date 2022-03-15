@@ -6,6 +6,8 @@ To make this possible, the stratux.conf file was moved to _/boot_ so it will rem
 
 If you do not want all of this, you can disable all of this completely by enabling this toggle in the settings page:
 
+open the [Stratux web interface](http://192.168.10.1/) > Settings > [Diagnostics](http://192.168.10.1/#/settings)
+
 ![Persistent logging](https://user-images.githubusercontent.com/1858945/132089698-c47b5fa4-145a-4d91-bbd7-9147c7928eaf.png)
 
 (Users of the US version first have to enable the advanced settings by rapidly clicking the Version number on the top of the Status page 7 times.)
