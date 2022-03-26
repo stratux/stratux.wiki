@@ -89,5 +89,8 @@ Pretty good Stratux support. Data is also read from Stratux Webservice, so for e
 # Enroute, using FLARM-NMEA protocol
 - automatically detects Stratux when connected to Stratux WLAN, status of connection is shown in Main Menu
 
-# Garmin Pilot
-not supported. Might work with the Flight Simulator (X-Plane) protocol.
+# Garmin Pilot, using GDL90 protocol (as of version 10.7)
+### Stratux Config
+- IP Address: 192.168.10.1
+### Garmin Pilot Config
+- under "Devices" select "Stratux"
