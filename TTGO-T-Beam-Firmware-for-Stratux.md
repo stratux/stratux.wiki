@@ -17,7 +17,7 @@ SoftRF usually comes preinstalled on your T-Beam, but you might still want to co
 
 # Installing/Updating OGN-Tracker Firmware
 As of Stratux Europe Edition version eu022, we provide pre-built OGN-Tracker firmware binaries with each Stratux release.
-Before proceeding, please check which version of the T-Beam you have. On the front side of the PCB, there should be a small text, e.g. TT22_V1.1 or TT22_V07. Verify which version you have before flashing any firmware!
+Before proceeding, please check which version of the T-Beam you have. On the front side of the PCB, there should be a small text, e.g. TT22_V1.1 or TT22_V07. Verify which version you have before flashing any firmware. Also you have to check the RF chip on the T-Beam if it says "SX1262" or not, as the SX1262 requires a different firmware.
 
 ### Flashing directly from your Stratux
 **Important:** This process only works if you have installed Stratux EU version eu025 or later.
@@ -25,8 +25,10 @@ Before proceeding, please check which version of the T-Beam you have. On the fro
 2. Download `putty` to your PC and connect it to the Stratux WiFi
 3. Use putty to connect to your Stratux (by default, connect to 192.168.10.1 in putty)
 4. When promted for login data, enter "pi" as a login name and "raspberry" as the password
-5. You should now see a promt like `pi@raspberrypi:~$`. If you have a T-Beam 1.0 or newer, type in this command: \
+5. You should now see a promt like `pi@raspberrypi:~$`.  If you have a T-Beam 1.0 or newer, type in this command: \
 ```sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh``` \
+If you have a T-Beam with an SX1262 chip, use this instead: \
+```sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh sx1262``` (only supported as of Stratux EU version v1.6r1-eu028)\
 If you have an older version, use this command: \
 ```sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh 0.7```
 6. Once the process has finished, unplug the T-Beam and plug it back in (or unplug the Stratux and plug it back in. But the T-Beam should lose power once to ensure correct initialization)
