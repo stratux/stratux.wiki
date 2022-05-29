@@ -22,7 +22,7 @@ If you receive errors about not having an internet connection, even though you c
 
 # Installing additional/custom map packs
 Stratux uses the very common "mbtiles" format to store map data. There are a lot of sources for prebuilt mbtiles archives.
-If you have such an archive, simply place them in the directory `/overlay/robase/opt/stratux/mapdata` and Stratux should automatically pick them up.
+If you have such an archive, simply place them in the directory `/overlay/robase/opt/stratux/mapdata` and Stratux should automatically pick them up (either enable "persistent logging first" or run `overlayctl unlock` to unlock temporarily - and `overlayctl lock` once you are done).
 
 **IMPORTANT**: As of version eu026, you will first have to either enable "Persistent logging" in the web interface, or run "overlayctl unlock" to make sure this directory is writable.
 
