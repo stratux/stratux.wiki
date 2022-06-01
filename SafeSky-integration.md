@@ -41,6 +41,8 @@ In the scenario whre you have your EFB running on a tablet which does not have i
 
 You should see both traffic sources on your EFB.
 
+![1653544948056 copy](https://user-images.githubusercontent.com/1389652/171402787-520d76f0-7782-4035-9131-f686964c51f6.jpg)
+
 ![IMG_0738 (1)](https://user-images.githubusercontent.com/1389652/171400981-063ed8fe-3717-4a97-8861-53176e27c66a.jpeg)
 
 
