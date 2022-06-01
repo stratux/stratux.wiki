@@ -1,4 +1,3 @@
-# Stratux with SafeSky
 SafeSky is a mobile App for all types of pilot providing a situation awareness to everyone. The App is presenting an overview map, and also a radar with alerts reporting converging traffics.
 
 Adding up SafeSky to your Stratux setup is creating a seamless eco-system that provides a unified GDL90 stream with your EFB (EasyVFR, SkyDemon, Air Navigation Pro...). As a pilot, you can then see simultaneously both traffic sources from your Stratux and from SafeSky.
