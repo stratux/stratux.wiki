@@ -17,6 +17,8 @@ In case your Stratux is not using the default IP address 192.168.10.1, you can t
 
 If you need to distinct traffic from SafeSky and Stratux, you can enable “Highlight SafeSky traffic” which will prefix all SafeSky call-signs with “ss” in front. On the stratux configuration page, it’s also possible to enable the debugging mode which will prefix Startux call-signs with “ea”.
 
+![IMG_D46E49630A19-1](https://user-images.githubusercontent.com/1389652/171400677-3858ceed-c96e-42b7-bb99-97d47578532d.jpeg)
+
 ## Usage with a single phone or tablet that has internet access
 Simply connect your phone or tablet to the Stratux Wifi as normal.
 It’s then possible to either operate with SafeSky running in the background, and your EFB on the foreground, or use the split view feature of your iPad or Android tablet to see both screens simultaneously:
@@ -25,6 +27,8 @@ It’s then possible to either operate with SafeSky running in the background, a
 * Start your EFB as before
 
 You should see both traffic sources on your EFB.
+
+![IMG_0635](https://user-images.githubusercontent.com/1389652/171400357-3b163efc-643f-4e4e-88dd-ebbeaf34b2be.jpeg)
 
 ## Usage with a phone and a separate tablet
 In the scenario whre you have your EFB running on a tablet which does not have internet connectivity with a SIM card, you can still easily set things up:
@@ -36,6 +40,9 @@ In the scenario whre you have your EFB running on a tablet which does not have i
 * Start your EFB as before
 
 You should see both traffic sources on your EFB.
+
+![IMG_0738 (1)](https://user-images.githubusercontent.com/1389652/171400981-063ed8fe-3717-4a97-8861-53176e27c66a.jpeg)
+
 
 ## A note for Android pilots:
 * On certain version, the phone will inform you that the wifi hotspot does not have any internet access, and will ask you if you want to route internet traffic to the GSM network. The answer is “Yes”
