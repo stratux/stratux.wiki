@@ -45,6 +45,12 @@ You should see both traffic sources on your EFB.
 
 ![IMG_0738 (1)](https://user-images.githubusercontent.com/1389652/171400981-063ed8fe-3717-4a97-8861-53176e27c66a.jpeg)
 
+## Stratux traffic in SafeSky App
+When selecting a traffic from the SafeSky App, it will appear with a "Stratux" source.
+The most recent positions are prioterised by default. Therefore, Stratux traffic always take precedence over SafeSky traffic.
+
+![IMG_3944](https://user-images.githubusercontent.com/1389652/172792150-29e9768a-9d06-4604-ae8c-cb2784a3fd8a.jpeg)
+
 
 ## A note for Android pilots:
 * On certain version, the phone will inform you that the wifi hotspot does not have any internet access, and will ask you if you want to route internet traffic to the GSM network. The answer is “Yes”
