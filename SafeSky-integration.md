@@ -31,7 +31,7 @@ You should see both traffic sources on your EFB.
 ![IMG_0635](https://user-images.githubusercontent.com/1389652/171400357-3b163efc-643f-4e4e-88dd-ebbeaf34b2be.jpeg)
 
 ## Usage with a phone and a separate tablet
-In the scenario whre you have your EFB running on a tablet which does not have internet connectivity with a SIM card, you can still easily set things up:
+In the scenario where you have your EFB running on a tablet which does not have internet connectivity with a SIM card, you can still easily set things up:
 
 * Install SafeSky on your phone that has a SIM card
 * Connect your phone to the Stratux Wifi
