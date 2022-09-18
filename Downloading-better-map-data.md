@@ -20,6 +20,14 @@ If you receive errors about not having an internet connection, even though you c
 ![grafik](https://user-images.githubusercontent.com/1858945/120117243-6d674a00-c18c-11eb-89bd-298dd55293d4.png)
 
 
+# Debugging Certificate Error
+If you see and error that current certificate is not trusted, please run the below first, then continue with the steps shown above:
+![How to fix Stratux OpenFlightMaps certificate error](https://dross.net/aviation/wp-content/uploads/2022/09/stratux-open-flight-maps-certificate-error.png)
+```
+systemctl start systemd-timesyncd
+systemctl stop systemd-timesyncd
+```
+
 # Installing additional/custom map packs
 Stratux uses the very common "mbtiles" format to store map data. There are a lot of sources for prebuilt mbtiles archives.
 If you have such an archive, simply place them in the directory `/overlay/robase/opt/stratux/mapdata` and Stratux should automatically pick them up (either enable "persistent logging first" or run `overlayctl unlock` to unlock temporarily - and `overlayctl lock` once you are done).
