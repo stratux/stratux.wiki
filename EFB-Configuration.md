@@ -94,3 +94,15 @@ Pretty good Stratux support. Data is also read from Stratux Webservice, so for e
 - IP Address: 192.168.10.1
 ### Garmin Pilot Config
 - under "Devices" select "Stratux"
+
+# SafeSky App
+On top of air2air Stratux traffic, SafeSky adds up 14 different traffic sources to your EFB display.
+### Stratux Config
+- IP Address: 192.168.10.1
+### SafeSky Config
+- Preferences -> Traffic Sharing
+- Under the "Navigation" section, pick your favorite EFB (SkyDemon, ForeFlight, EasyVFR...)
+- Under the "External traffic device", select "Stratux"
+- If you want your Stratux collected traffic to be shared with the rest of the SafeSky pilot community, simply enable "Relay traffic"
+
+More details here: https://github.com/b3nn0/stratux/wiki/SafeSky-integration
