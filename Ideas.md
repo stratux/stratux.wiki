@@ -47,3 +47,13 @@ Please, correct me if I wrote something which is not correct.
 **Multiple WiFi sticks** - [WiFi client mode](https://github.com/b3nn0/stratux/wiki/WiFi-client-mode)
  - Raspberry Pi as passthrough for Internet data + inject Stratux data
  - permanently add the function, better if toggled via the interface.
+
+**There is a relatively new device from down under: BerryGPS/IMU V4. https://ozzmaker.com/berrygps-berrygps-imu-quick-start-guide/ 
+ - This device incorporates a magnetometer with AHRS and GPS, and can deliver all of the data over SPI
+ - Fan control would need to be reconfigured 
+ - One USB port would be free from GPS
+ - GPS is moved away from the SDRs to the opposite end of the PI. (better cooling of the SDRs, maybe)
+ - External GPS antenna capable.
+ - Bolts to the PI board with 2 screws, or 4 screws for PI Zero.
+ - If installed on PI Zero, a stand alone mag ref/AHRS could be built for remote mounting, in a sealed case referenced to the aircraft static port. 
+ - Other functionalities would follow, like display of wind speed and direction. 
