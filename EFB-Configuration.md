@@ -9,7 +9,6 @@ These settings apply as of 1.5b2-eu010.
 
 # SkyDemon, using FLARM-NMEA protocol (recommended)
 ### Stratux config
-- SkyDemon disconnect workaround - doesn't matter - only affects GDL90
 - IP Address - 192.168.1.1
 ### SkyDemon config (as of SkyDemon version 3.15.3)
 - Settings -> Third-Party Devices: enable FLARM Devices -> "Air Avionics AT-1" or "FLARM via Airconnect"
@@ -18,7 +17,6 @@ These settings apply as of 1.5b2-eu010.
 # SkyDemon, using GDL90 protocol
 - less recommended as FLARM-NMEA has better support for bearingless targets
 ### Stratux config
-- SkyDemon disconnect workaround - enable
 - IP Address - 192.168.10.1 or 192.168.1.1
 - optional: GDL90 bearingless target circle emulation - enable
 ### SkyDemon config
