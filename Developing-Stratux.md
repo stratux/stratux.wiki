@@ -21,9 +21,9 @@ sudo -s
 cd /root
 git clone --recursive https://github.com/b3nn0/stratux.git
 apt install build-essential
-wget https://golang.org/dl/go1.17.1.linux-arm64.tar.gz
-tar xzf go1.17.1.linux-arm64.tar.gz
-rm go1.17.1.linux-arm64.tar.gz
+wget https://golang.org/dl/go1.20.1.linux-arm64.tar.gz
+tar xzf go1.20.1.linux-arm64.tar.gz
+rm go1.20.1.linux-arm64.tar.gz
 ```
 Afterwards, install Visual Studio Code on your PC, and additionally install and configure the VSCode Remote-SSH Extension: https://code.visualstudio.com/docs/remote/ssh
 When done, connect to the RPi as root via Visual Studio Code.
