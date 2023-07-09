@@ -7,18 +7,17 @@ You need to have a Stratux connected with one of the T-Beams supported by [GXAir
 If you are familiar with the OGN tracker you are familiar with the procedure as mentioned here [OGN Tracker](https://github.com/b3nn0/stratux/wiki/Build-example-3:-Include-transmission-capabilities,-so-others-can-see-you-as-well).
 The procedure to flash your T-Beam are mention on [this page](https://github.com/b3nn0/stratux/wiki/TTGO-T-Beam-Firmware-for-Stratux)
 
-# Stratix COnfiguration.
+# Stratux Configuration.
 
 There are two ways how to configure your GxAirCom together with stratux.
 
-* ICAO : USe this if your airplane is equipped with a mode-s transponder. In this case, the Tracker Address is the same as your mode-s address
+* ICAO : Use this if your airplane is equipped with a mode-s transponder. In this case, the Tracker Address is the same as your mode-s address
 * FLARM : If you do not have mode-s transponder (rare but possible) then you can use the default value as found by Stratux 
 
 Example configuration for a plane with a mode-s transponder:
 
 <img width="739" alt="image" src="https://github.com/b3nn0/stratux/assets/720814/ee96f694-f27c-4e31-9e9b-668858fec476">
  
-
 
 # Troubleshooting
 We have seen with a few cases where the GxAirCOm won't always boot up. To start trouble shooting you need to connect to GxAirCom over WIFI [this page](https://github.com/gereic/GXAirCom/wiki/Upgrading---updating-the-firmware-using-the-internal-web-interface-and-a-cellphone#1-first-you-need-to-download-the-latest-version) on how to do this, however _do not use the version mentioned on that page._ 
