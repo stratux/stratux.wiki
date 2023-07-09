@@ -8,8 +8,33 @@ If you are familiar with the OGN tracker you are familiar with the procedure as 
 The procedure to flash your T-Beam are mention on [this page](https://github.com/b3nn0/stratux/wiki/TTGO-T-Beam-Firmware-for-Stratux)
 
 # Troubleshooting
-We have seen with a few cases where the GxAirCOm won't always boot up. To start trouble shooting check [this page]() 
+We have seen with a few cases where the GxAirCOm won't always boot up. To start trouble shooting you need to connect to GxAirCom over WIFI [this page](https://github.com/gereic/GXAirCom/wiki/Upgrading---updating-the-firmware-using-the-internal-web-interface-and-a-cellphone#1-first-you-need-to-download-the-latest-version) on how to do this, however _do not use the version mentioned on that page._ 
 
-<img width="640" alt="image" src="https://github.com/b3nn0/stratux/assets/720814/69c9072e-640a-4eeb-913d-f2d7b828a46a">
+## Validate Stratux version
+Head over to the [Info](http://192.168.4.1/info.html)
+
+Validate that:
+* It you have a stratux version:
+* Validate you selected the t-beam you have
+
+![image](https://github.com/b3nn0/stratux/assets/720814/1fae15f1-c61a-479c-b6a8-4fb56e8a2c1f)
+
+## Validate GPS reception
+Go to the [info page](http://192.168.4.1/info.html) and see if the T-Beam receives any satellites:
+
+![image](https://github.com/b3nn0/stratux/assets/720814/25cf586b-54dc-48c2-b31d-01392c0dae86)
+
+If you see satellites then your T-Beam version is correctly identified.
+
+
+## Still no GPS? 
+Sometimes when you have been playing around with your T-Beam, the GPS is in the wrong state. Resetting might help.
+
+Ensure the output is set to Serial' then click on config GPS. When done, click 'Saving Config and Restart' at the bottom of the page
+
+![image](https://github.com/b3nn0/stratux/assets/720814/d7edd59c-cb5b-462e-beae-81bd94862350)
+
+
+
 
 
