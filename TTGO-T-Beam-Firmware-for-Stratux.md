@@ -59,10 +59,6 @@ You can now unplug your T-Beam and connect it to your Stratux.
 # Installing/Updating SoftRF
 Refer to [here](https://github.com/lyusupov/SoftRF/releases) and [here](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/README.md#esp32) for downloads and flashing instructions (section ESP32 is relevant for the T-Beam). 
 
-# Installing/Updating OGN-Tracker Firmware
-As of Stratux Europe Edition version eu022, we provide pre-built OGN-Tracker firmware binaries with each Stratux release.
-Before proceeding, please check which version of the T-Beam you have. On the front side of the PCB, there should be a small text, e.g. TT22_V1.1 or TT22_V07. Verify which version you have before flashing any firmware. Also you have to check the RF chip on the T-Beam if it says "SX1262" or not, as the SX1262 requires a different firmware.
-
 # Installing/Updating GxAirCom-Tracker Firmware
 We provide pre-built GxAirCom-Tracker firmware binaries with each Stratux release.
 Before proceeding, please check which version of the T-Beam you have. We only support the T-Beam hardware that is also supported b GxAirCom, see  [Hardware-supported](https://github.com/gereic/GXAirCom/wiki/Hardware-supported)
