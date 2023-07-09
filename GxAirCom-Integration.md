@@ -25,6 +25,8 @@ We have seen with a few cases where the GxAirCOm won't always boot up. To start 
 ## Validate if gxAirCom is communicating:
 For Stratux to configure the GxAirCom device it takes up to 2 minutes to correctly configure the device and validate its working. In the end of the process you should be presented with this screen:
 
+<img width="640" alt="image" src="https://github.com/b3nn0/stratux/assets/720814/5e19c342-316a-4e7d-af29-e49941b753f7">
+
 ## Validate Stratux version
 Head over to the [Info](http://192.168.4.1/info.html)
 
