@@ -1,12 +1,12 @@
 # Firmware choices
 There are two major firmwares that are useful to use in combination with Stratux, which offer different advantages: [SoftRF](https://github.com/lyusupov/SoftRF) and [OGN-Tracker](https://github.com/pjalocha/esp32-ogn-tracker).
 
-| | SoftRF | OGN-Tracker | Notes
-|--|--|--|--
-RX Capabilities | Choose one of Legacy, FANET, PilotAware, OGNTP | OGNTP | This assists the 868Mhz SDR. Range of the T-Beam is quite limited, so this is not an important factor for Stratux
-TX Capabilities | Choose one of Legacy, FANET, PilotAware, OGNTP | OGNTP and PilotAware in parallel (in the future potentially also FANET)
-GPS Capabilities | 1 Hz, static configuration | 5 Hz, free configuration | This is especially important for AHRS. Using 1Hz SoftRF will drastically decrease AHRS performance in Stratux. Additionally, Stratux can configure the OGN-Tracker to use all major satellite systems if the hardware supports it (GPS+Glonass+Galileo including SBAS).
-Stratux support  | Limited, Stratux uses GPS Data and received traffic | Extendend, Stratux web interface allows configuration of OGN Tracker (device address, transmitted pilot name, aircraft type, ...), Stratux will automatically exclude your ID from traffic reports, etc.
+| | SoftRF | OGN-Tracker | GxAirCom (Experimental) | Notes
+|--|--|--|--|--
+RX Capabilities | Choose one of Legacy, FANET, PilotAware, OGNTP | OGNTP | Flarm, Fanet | This assists the 868Mhz SDR. Range of the T-Beam is quite limited, so this is not an important factor for Stratux
+TX Capabilities | Choose one of Legacy, FANET, PilotAware, OGNTP | OGNTP and PilotAware in parallel (in the future potentially also FANET) | FLARM, Fanet
+GPS Capabilities | 1 Hz, static configuration | 5 Hz, free configuration | 5 Hz, free configuration | This is especially important for AHRS. Using 1Hz SoftRF will drastically decrease AHRS performance in Stratux. Additionally, Stratux can configure the OGN-Tracker to use all major satellite systems if the hardware supports it (GPS+Glonass+Galileo including SBAS).
+Stratux support  | Limited, Stratux uses GPS Data and received traffic | Extendend, Stratux web interface allows configuration of OGN Tracker (device address, transmitted pilot name, aircraft type, ...), Stratux will automatically exclude your ID from traffic reports, etc. |  Extendend, Stratux web interface allows configuration of OGN Tracker (device address, transmitted pilot name, aircraft type, ...)
 
 \
 For use with Stratux, we recommend OGN-Tracker firmware, as it is well integrated and doesn't break the AHRS functionality (Note: You CAN NOT verify this on the ground. The GPS is mainly a factor for AHRS when airborne. On the ground, all looks good, but in the air, the 1Hz GPS configuration of SoftRF will not be enough).
@@ -58,3 +58,21 @@ You can now unplug your T-Beam and connect it to your Stratux.
 
 # Installing/Updating SoftRF
 Refer to [here](https://github.com/lyusupov/SoftRF/releases) and [here](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/README.md#esp32) for downloads and flashing instructions (section ESP32 is relevant for the T-Beam). 
+
+# Installing/Updating OGN-Tracker Firmware
+As of Stratux Europe Edition version eu022, we provide pre-built OGN-Tracker firmware binaries with each Stratux release.
+Before proceeding, please check which version of the T-Beam you have. On the front side of the PCB, there should be a small text, e.g. TT22_V1.1 or TT22_V07. Verify which version you have before flashing any firmware. Also you have to check the RF chip on the T-Beam if it says "SX1262" or not, as the SX1262 requires a different firmware.
+
+# Installing/Updating GxAirCom-Tracker Firmware
+We provide pre-built GxAirCom-Tracker firmware binaries with each Stratux release.
+Before proceeding, please check which version of the T-Beam you have. We only support the T-Beam hardware that is also supported b GxAirCom, see  [Hardware-supported](https://github.com/gereic/GXAirCom/wiki/Hardware-supported)
+
+### Flashing directly from your Stratux
+**Important:** This process only works if you have installed Stratux EU version eu029 or later.
+1. Plug the T-Beam into one of your Stratux USB Ports via a Micro-USB cable
+2. Download `putty` to your PC and connect it to the Stratux WiFi
+3. Use putty to connect to your Stratux (by default, connect to 192.168.10.1 in putty)
+4. When promted for login data, enter "pi" as a login name and "raspberry" as the password
+5. You should now see a promt like `pi@raspberrypi:~$`.  If you have a T-Beam 1.0 or newer, type in this command: \
+```sudo /opt/stratux/GxAirCom/install-GxAirCom-Stratux-firmware.sh``` \
+6. Once the process has finished, the script should have restarted stratux again.
