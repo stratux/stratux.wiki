@@ -1,1 +1,1 @@
-As of Stratux EU version eu027, Wifi AP+Client mode, including internet passthrough/routing is directly implemented in Stratux and can be configured in the settings.
+As of Stratux EU version eu027, Wifi AP+Client mode, including internet passthrough/routing is directly implemented in Stratux and can be configured in the settings: Stratux web interface > Settings > [WiFi](http://192.168.10.1/#/settings)
