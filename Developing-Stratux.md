@@ -37,6 +37,8 @@ Before debugging, run `stxstop` to stop the already running stratux service.
 There is also a makefile in the repository, so `make && make install && stxrestart` would be a simple way to build, install and start.
 
 ## Local x86 Linux Setup
+This is an **ADVANCED** setup, which requires experience with the Linux shell, system, and common build processes. Do not open issues if you can't get it to work - you are on your own here.
+
 First, you need to install and setup go and its dependencies.
 Once done, you can try to build your first X86 version of Stratux. Clone the Stratux repository and run `make`.
 To make everything work, you will also have to run `sudo make install`, so that Stratux can find the OGN decoder, dump1090, etc. This will also install Stratux service files and udev rules. If you don't want that, you can instead run `make optinstall` to only install the stuff that resides in `/opt/stratux`.
