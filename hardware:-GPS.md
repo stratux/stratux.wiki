@@ -1,0 +1,56 @@
+### Stratux GPS basics
+GPS is an essential part of stratux, it is used for
+* relating your own aircraft position to the aircrafts
+* for the AHRS (Attitude Heading Reference System)
+* for setting the raspberry pi system time
+
+The following GPS sources can be used with stratux:  
+**a GPS mouse connected to one of the USB-ports**  
+ plug and play   
+ easy to use with a long wire   
+ high refresh rate - low latency   
+
+**a GPS module connected to the raspberry pi UART pins**  
+ wider choice of products  
+ better value/price ratio  
+ smaller - better to integrate into your custom case  
+ pretty much plug and play  
+ high refresh rate - low latency   
+
+**GPS data from a t-beam flashed with softrf, OGN-tracker of GxAirCom**   
+ easy option if your stratux build has a t-beam anyway  
+ lower refresh rate  
+
+### U-blox GPS devices
+Most of the GPS devices use a u-blox chip, they offer high quality at a very reasonable price.
+These ublox chips are then assembled with some other parts to a GPS-module or a GPS-mouse.
+These chips communicate via a serial interface - when using module the serial interface is connected directly to the raspberry pi's serial pins, when using a mouse there is an additional serial to usb converter chip - but it's always the same ublox chip that does the GPS stuff.  
+The following revisions of ublox chips exist (they are all compatible with stratux):
+ublox 6,7 and older -> do not use them for new projects
+ublox 8: decent quality, use them if you can't get an ublox 9 or ublox 10
+ublox 9: less power consumption than ublox 8, best performance, this is your 1. choice  
+ublox 10: slightly lower performance than ublox 9 but better than ublox 8 lowest power consumption, this should be your 2. choice
+
+all those ublox chips are configured by stratux automaticly, regardless of being connected via usb or serial, the most important steps stratux does
+* raise the serial baud rate to a higher speed, default is 115200baud (this is done for USB-connected ublox devices, too)
+* raise the refresh rate to 10Hz if possible
+* configure the NMEA data that that the ublox should send to stratux
+
+for ublox 6,7,8,9 some additional optimisations are configured as well - most of the time they do not make a big difference
+
+###Auto configuration of ublox GPS
+usb connected 
+
+###Manual configuration of ublox GPS
+The ublox configuration can be set manually by editing the config file, this overrides the auto configuration. To do this, you should have at least some basic linux knowledge, start by logging into your stratux (use ssh on linux and putty on windows)
+if you have configured a password for root, login as root if you haven't, login as pi:
+
+ssh pi@stratux
+
+default password for pi is "raspberry"
+
+then do
+
+sudo nano /boot/stratux.conf
+
+scroll down to the bottom here you will find the following parameters:
