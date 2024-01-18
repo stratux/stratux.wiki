@@ -38,19 +38,19 @@ all those ublox chips are configured by stratux automaticly, regardless of being
 
 for ublox 6,7,8,9 some additional optimisations are configured as well - most of the time they do not make a big difference
 
-###Auto configuration of ublox GPS
+### Auto configuration of ublox GPS
 usb connected 
 
-###Manual configuration of ublox GPS
+### Manual configuration of ublox GPS
 The ublox configuration can be set manually by editing the config file, this overrides the auto configuration. To do this, you should have at least some basic linux knowledge, start by logging into your stratux (use ssh on linux and putty on windows)
 if you have configured a password for root, login as root if you haven't, login as pi:
 
-ssh pi@stratux
+```ssh pi@stratux```
 
 default password for pi is "raspberry"
 
 then do
 
-sudo nano /boot/stratux.conf
+```sudo nano /boot/stratux.conf```
 
 scroll down to the bottom here you will find the following parameters:
