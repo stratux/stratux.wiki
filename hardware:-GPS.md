@@ -47,7 +47,7 @@ if you have configured a password for root, login as root if you haven't, login 
 
 ```ssh pi@stratux```
 
-default password for pi is "raspberry"
+default password for pi is ```raspberry```
 
 then do
 
