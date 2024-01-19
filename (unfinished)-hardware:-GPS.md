@@ -54,3 +54,18 @@ then do
 ```sudo nano /boot/stratux.conf```
 
 scroll down to the bottom here you will find the following parameters:
+```
+...
+  "GpsManualConfig": false,
+  "GpsManualDevice": "/dev/ttyAMA0",
+  "GpsManualChip": "ublox",
+  "GpsManualTargetBaud": 115200,
+...
+```
+GpsManualConfig:  
+Set this to true to conifgure GPS manually. When set to false, auto conifg is in use and all parameter below will be ignored. Default is false
+
+GpsManualDevice:
+The device used for the serial communication with the GPS device. Defaults to "/dev/ttyAMA0" which is the raspi hardware UART. For infos about physical connection to the raspi uart read the section below.
+
+GpsManualChip
