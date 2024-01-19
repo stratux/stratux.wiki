@@ -48,8 +48,18 @@ BK-XXX   ublox9, best performance
 BE-XXX   ublox10 2. choice
 BN-XXX   ulox8
 
+### Attaching a GPS module to the raspberry pi  
+You will find zillions of good instructions if you google ["wiring raspberry pi serial GPS"](https://www.google.com/search?q=raspberry+pi+serial+GPS+wiring). Use a bidirectional connection with 4 wires (VCC/5V, GND, TX, RX). If your module has more than 4 wires just use those 4 and leave the remaining unconnected. Remember to cross TX and RX. You have plenty of options for connecting the wires like soldering, crimping, jumper wires. Just keep in mind that any installation on an aircraft should be vibration resistant.
+
 ### Auto configuration of ublox GPS
-usb connected 
+By default, stratux will try to autoconfigure your GPS device like so:
+If you attach an usb GPS, the GPS type will be recognized by the udev system, for ublox devices the following values will be applied:
+- the ublox generation derived from the usb id, that hopefully has been set correctly by the usb-mouse manufacturer  
+- a target baud rate of 115200 baud is assumed
+If you attach a serial ublox GPS module:
+- ublox type is set to generic ublox (as "ublox" in manual configuration)
+- initial connect is tried with these baud rates: 115200, 38400, 9600  
+- baudrate is raised to 115200 baud
 
 ### Manual configuration of ublox GPS
 The ublox configuration can be set manually by editing the config file, this overrides the auto configuration. To do this, you should have at least some basic linux knowledge, start by logging into your stratux (use ssh on linux and putty on windows)
@@ -82,3 +92,8 @@ The device used for the serial communication with the GPS device. Defaults to "/
 The chip build into your GPS-device. This info is used by stratux for configuring the GPS device at startup. Possible values are:  
 ```ublox6, ublox7, ublox8, ublox9, ublox10, ublox, other```  
 "ublox" will work for any ublox device and is the default value. If you know your ublox generation using the specific config is prefered. If you select "other" no startup configuration will be aplied - the GPS-device is used as configured by default.
+
+**GpsManualTargetBaud**
+Ther target baudrate for the serial connection. It is recommended to use one of the following values:  
+115200, 38400, 9600, 230400, 500000, 1000000, 2000000
+All these values are also tried for the initial connection. Usually much higher baudrates as 115200 work well. Just try it.
