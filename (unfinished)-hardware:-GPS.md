@@ -43,19 +43,21 @@ all those ublox chips are configured by stratux automaticly, regardless of being
 for ublox 6,7,8,9 some additional optimisations are configured as well - most of the time they do not make a big difference  
 
 ### GPS modules  
-you can find an abundance of GPS modules on chinese sites like aliexpress. However they vary in quality. A major chinese manufacturer of ublox based GPS modules is Beitian. They have a naming scheme that makes it easy to identify the ublox generation. The module identifieres start with 2 letter:
-BK-XXX   ublox9, best performance
-BE-XXX   ublox10 2. choice
-BN-XXX   ulox8
+you can find an abundance of GPS modules on chinese sites like [aliexpress](https://www.aliexpress.com/w/wholesale-gps-module-ublox.html). However they vary in quality. A major chinese manufacturer of ublox based GPS modules is Beitian. They have a naming scheme that makes it easy to identify the ublox generation. The module identifieres start with 2 letter:  
+BK-XXX   ublox9, best performance  
+BE-XXX   ublox10 2. choice  
+BN-XXX   ulox8  
+Their own shop has high shipping rates but beitian GPS modules can be found on all chinese shops like [aliexpress](https:/www.aliexpress.com/w/wholesale-gps-module-beitian.html)
 
 ### Attaching a GPS module to the raspberry pi  
 You will find zillions of good instructions if you google ["wiring raspberry pi serial GPS"](https://www.google.com/search?q=raspberry+pi+serial+GPS+wiring). Use a bidirectional connection with 4 wires (VCC/5V, GND, TX, RX). If your module has more than 4 wires just use those 4 and leave the remaining unconnected. Remember to cross TX and RX. You have plenty of options for connecting the wires like soldering, crimping, jumper wires. Just keep in mind that any installation on an aircraft should be vibration resistant.
 
 ### Auto configuration of ublox GPS
-By default, stratux will try to autoconfigure your GPS device like so:
-If you attach an usb GPS, the GPS type will be recognized by the udev system, for ublox devices the following values will be applied:
-- the ublox generation derived from the usb id, that hopefully has been set correctly by the usb-mouse manufacturer  
-- a target baud rate of 115200 baud is assumed
+By default, stratux will try to autoconfigure your GPS device like so:  
+If you attach an usb GPS, the GPS type will be recognized by the udev system, for usb ublox devices the following values will be applied:  
+- the ublox generation derived from the usb id, that hopefully has been set correctly by the usb-mouse manufacturer
+- a target baud rate of 115200 baud is assumed  
+  
 If you attach a serial ublox GPS module:
 - ublox type is set to generic ublox (as "ublox" in manual configuration)
 - initial connect is tried with these baud rates: 115200, 38400, 9600  
@@ -86,7 +88,7 @@ scroll down to the bottom here you will find the following parameters:
 Set this to true to conifgure GPS manually. When set to false, auto conifg is in use and all parameter below will be ignored. Default is false
 
 **GpsManualDevice:**
-The device used for the serial communication with the GPS device. Defaults to "/dev/ttyAMA0" which is the raspi hardware UART. For infos about physical connection to the raspi uart read the section below.
+The device used for the serial communication with the GPS device. Defaults to "/dev/ttyAMA0" which is the raspi hardware UART. 
 
 **GpsManualChip:**  
 The chip build into your GPS-device. This info is used by stratux for configuring the GPS device at startup. Possible values are:  
