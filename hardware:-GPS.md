@@ -47,7 +47,7 @@ you can find an abundance of GPS modules on chinese sites like [aliexpress](http
 BK-XXX   ublox9, best performance  
 BE-XXX   ublox10 2. choice  
 BN-XXX   ulox8  
-Their own shop has high shipping rates but beitian GPS modules can be found on all chinese shops like [aliexpress](https:/www.aliexpress.com/w/wholesale-gps-module-beitian.html)
+Their own shop has high shipping rates but beitian GPS modules can be found on all chinese shops like [aliexpress](https://www.aliexpress.com/w/wholesale-gps-module-beitian.html)
 
 ### Attaching a GPS module to the raspberry pi  
 You will find zillions of good instructions if you google ["wiring raspberry pi serial GPS"](https://www.google.com/search?q=raspberry+pi+serial+GPS+wiring). Use a bidirectional connection with 4 wires (VCC/5V, GND, TX, RX). If your module has more than 4 wires just use those 4 and leave the remaining unconnected. Remember to cross TX and RX. You have plenty of options for connecting the wires like soldering, crimping, jumper wires. Just keep in mind that any installation on an aircraft should be vibration resistant.
