@@ -29,7 +29,9 @@ The following revisions of ublox chips exist (they are all compatible with strat
 ublox 6,7 and older -> do not use them for new projects
 ublox 8: decent quality, use them if you can't get an ublox 9 or ublox 10
 ublox 9: less power consumption than ublox 8, best performance, this is your 1. choice  
-ublox 10: slightly lower performance than ublox 9 but better than ublox 8 lowest power consumption, this should be your 2. choice
+ublox 10: slightly lower performance than ublox 9 but better than ublox 8 lowest power consumption, this should be your 2. choice  
+
+<img src="https://private-user-images.githubusercontent.com/84373666/298000902-a808d7af-8b0a-4194-8a76-ac00bf756d89.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MDU2NTMxOTQsIm5iZiI6MTcwNTY1Mjg5NCwicGF0aCI6Ii84NDM3MzY2Ni8yOTgwMDA5MDItYTgwOGQ3YWYtOGIwYS00MTk0LThhNzYtYWMwMGJmNzU2ZDg5LmpwZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDAxMTklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwMTE5VDA4MjgxNFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTk4ODQxMzExYjUyZWU0MjQzNTJjOTE2MGU5ODBmNjM2NDkwZmY3NTBlODkyYjFjOWY4Yjc4NWVkYjdhZWM4MDImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.1O5fsJDeLPBH-71vxXNs0eDXncxUaNXTGsCXMhljYGM" alt="chart" width="400"/>  
 
 all those ublox chips are configured by stratux automaticly, regardless of being connected via usb or serial, the most important steps stratux does
 * raise the serial baud rate to a higher speed, default is 115200baud (this is done for USB-connected ublox devices, too)
