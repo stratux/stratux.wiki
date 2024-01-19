@@ -25,11 +25,13 @@ The following GPS sources can be used with stratux:
 Most of the GPS devices use a u-blox chip, they offer high quality at a very reasonable price.
 These ublox chips are then assembled with some other parts to a GPS-module or a GPS-mouse.
 These chips communicate via a serial interface - when using module the serial interface is connected directly to the raspberry pi's serial pins, when using a mouse there is an additional serial to usb converter chip - but it's always the same ublox chip that does the GPS stuff.  
-The following revisions of ublox chips exist (they are all compatible with stratux):
+The following generations of ublox chips exist (they are all compatible with stratux):
 ublox 6,7 and older -> do not use them for new projects
 ublox 8: decent quality, use them if you can't get an ublox 9 or ublox 10
 ublox 9: less power consumption than ublox 8, best performance, this is your 1. choice  
-ublox 10: slightly lower performance than ublox 9 but better than ublox 8 lowest power consumption, this should be your 2. choice  
+ublox 10: slightly lower performance than ublox 9 but better than ublox 8 lowest power consumption, this should be your 2. choice.  
+Here are some typical specs of ublox8, ublox9 and ublox10 when assembled into a module with ceramic antenna:  
+ 
 
 <img src="https://private-user-images.githubusercontent.com/84373666/298000902-a808d7af-8b0a-4194-8a76-ac00bf756d89.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MDU2NTMxOTQsIm5iZiI6MTcwNTY1Mjg5NCwicGF0aCI6Ii84NDM3MzY2Ni8yOTgwMDA5MDItYTgwOGQ3YWYtOGIwYS00MTk0LThhNzYtYWMwMGJmNzU2ZDg5LmpwZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDAxMTklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwMTE5VDA4MjgxNFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTk4ODQxMzExYjUyZWU0MjQzNTJjOTE2MGU5ODBmNjM2NDkwZmY3NTBlODkyYjFjOWY4Yjc4NWVkYjdhZWM4MDImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.1O5fsJDeLPBH-71vxXNs0eDXncxUaNXTGsCXMhljYGM" alt="chart" width="400"/>  
 
@@ -38,7 +40,13 @@ all those ublox chips are configured by stratux automaticly, regardless of being
 * raise the refresh rate to 10Hz if possible
 * configure the NMEA data that that the ublox should send to stratux
 
-for ublox 6,7,8,9 some additional optimisations are configured as well - most of the time they do not make a big difference
+for ublox 6,7,8,9 some additional optimisations are configured as well - most of the time they do not make a big difference  
+
+### GPS modules  
+you can find an abundance of GPS modules on chinese sites like aliexpress. However they vary in quality. A major chinese manufacturer of ublox based GPS modules is Beitian. They have a naming scheme that makes it easy to identify the ublox generation. The module identifieres start with 2 letter:
+BK-XXX   ublox9, best performance
+BE-XXX   ublox10 2. choice
+BN-XXX   ulox8
 
 ### Auto configuration of ublox GPS
 usb connected 
@@ -64,10 +72,13 @@ scroll down to the bottom here you will find the following parameters:
   "GpsManualTargetBaud": 115200,
 ...
 ```
-GpsManualConfig:  
+**GpsManualConfig:**  
 Set this to true to conifgure GPS manually. When set to false, auto conifg is in use and all parameter below will be ignored. Default is false
 
-GpsManualDevice:
+**GpsManualDevice:**
 The device used for the serial communication with the GPS device. Defaults to "/dev/ttyAMA0" which is the raspi hardware UART. For infos about physical connection to the raspi uart read the section below.
 
-GpsManualChip
+**GpsManualChip:**  
+The chip build into your GPS-device. This info is used by stratux for configuring the GPS device at startup. Possible values are:  
+```ublox6, ublox7, ublox8, ublox9, ublox10, ublox, other```  
+"ublox" will work for any ublox device and is the default value. If you know your ublox generation using the specific config is prefered. If you select "other" no startup configuration will be aplied - the GPS-device is used as configured by default.
