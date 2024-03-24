@@ -14,6 +14,8 @@ As of Stratux-EU 025, we recommend working remotely on the Pi, preferably a Pi4.
 ## Remote Setup
 To work remotely on the PI, first, **make sure your Stratux is connected to the internet**. You will also have to **Enable persistent logging on the web interface** to make sure that the file system of the PI is writable.
 
+Additionally, keep in mind that the PI's CPU is clocked down by default in the Stratux image to save some power. This makes compiling stuff extremely slow. Therefore it is recommended to remove/comment the *_freq lines in /boot/config.txt (or /boot/firmware/config.txt starting with bookworm) and restarting it.
+
 Then connect to it via Putty/SSH and set a root password (`sudo passwd`).
 Now clone the Stratux repository and install some dependencies/go:
 ```bash
