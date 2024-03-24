@@ -18,9 +18,9 @@ Then connect to it via Putty/SSH and set a root password (`sudo passwd`).
 Now clone the Stratux repository and install some dependencies/go:
 ```bash
 sudo -s
+apt install build-essential git
 cd /root
 git clone --recursive https://github.com/b3nn0/stratux.git
-apt install build-essential
 wget https://golang.org/dl/go1.20.1.linux-arm64.tar.gz
 tar xzf go1.20.1.linux-arm64.tar.gz
 rm go1.20.1.linux-arm64.tar.gz
