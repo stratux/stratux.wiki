@@ -57,3 +57,6 @@ Please, correct me if I wrote something which is not correct.
  - Bolts to the PI board with 2 screws, or 4 screws for PI Zero.
  - If installed on PI Zero, a stand alone mag ref/AHRS could be built for remote mounting, in a sealed case referenced to the aircraft static port. 
  - Other functionalities would follow, like display of wind speed and direction. 
+
+**Support output of nearby Radio stations
+Trig and other Radios support the option of showing radio stations nearby, it would be great if Stratux could output these frequencies to the Radio. The connection is via RS232 and the standard protocol used is the Garmin SL40 which Garmin helpfully published at the back of the SL40 manual - http://www.aeroelectric.com/Installation_Data/Garmin/SL40_IM.pdf 
