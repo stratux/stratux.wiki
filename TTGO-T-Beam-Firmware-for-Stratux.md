@@ -1,7 +1,9 @@
-# IMPORTANT NOTICE, 2023-08
-Newer T-Beams seem to be shipped with a new power management chip (AXP2101). This chip is NOT YET SUPPORTED BY OGN TRACKER!
-Work is in progress to support it, but it will take a while. Until that is implemented, only SoftRF and GxAirCom will work.
-It also does NOT support the more modern T-Beam variants (S3 etc.)
+# IMPORTANT NOTICE, 2024-06
+Newer T-Beams seem to be shipped with a new power management chip (AXP2101). This chip was not supported by OGN Tracker for a long time.
+There is now a beta release that implements support for it, but it is not yet shipped in a stable Stratux version.
+To install it, you can download the respective firmware archive for your T-Beam here: https://github.com/b3nn0/stratux/tree/master/ogn
+and install it externally (e.g. with the "Windows" flashing method below).
+
 
 # Firmware choices
 There are two major firmwares that are useful to use in combination with Stratux, which offer different advantages: [SoftRF](https://github.com/lyusupov/SoftRF) and [OGN-Tracker](https://github.com/pjalocha/esp32-ogn-tracker).
