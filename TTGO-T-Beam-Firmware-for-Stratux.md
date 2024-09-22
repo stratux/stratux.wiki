@@ -25,7 +25,7 @@ Before proceeding, please check which version of the T-Beam you have. On the fro
 2. Download `putty` to your PC and connect it to the Stratux WiFi
 3. Use putty to connect to your Stratux (by default, connect to 192.168.10.1 in putty)
 4. When promted for login data, enter "pi" as a login name and "raspberry" as the password
-5. You should now see a promt like `pi@raspberrypi:~$`.  Depending on your specific T-Beam variant, run one of these commands:
+5. You should now see a promt like `pi@raspberrypi:~$`.  Depending on your specific T-Beam variant, run one of these commands (Note: The T-Beam 1.1 requires the tbeam10 firmware variant):
 ```
 sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh ogn-tracker-bin-tbeam07-sx1276
 sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh ogn-tracker-bin-tbeam10-sx1262
