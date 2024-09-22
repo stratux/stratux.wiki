@@ -1,10 +1,3 @@
-# IMPORTANT NOTICE, 2024-06
-Newer T-Beams seem to be shipped with a new power management chip (AXP2101). This chip was not supported by OGN Tracker for a long time.
-There is now a beta release that implements support for it, but it is not yet shipped in a stable Stratux version.
-To install it, you can download the respective firmware archive for your T-Beam here: https://github.com/b3nn0/stratux/tree/master/ogn
-and install it externally (e.g. with the "Windows" flashing method below).
-
-
 # Firmware choices
 There are two major firmwares that are useful to use in combination with Stratux, which offer different advantages: [SoftRF](https://github.com/lyusupov/SoftRF) and [OGN-Tracker](https://github.com/pjalocha/esp32-ogn-tracker).
 
@@ -32,12 +25,15 @@ Before proceeding, please check which version of the T-Beam you have. On the fro
 2. Download `putty` to your PC and connect it to the Stratux WiFi
 3. Use putty to connect to your Stratux (by default, connect to 192.168.10.1 in putty)
 4. When promted for login data, enter "pi" as a login name and "raspberry" as the password
-5. You should now see a promt like `pi@raspberrypi:~$`.  If you have a T-Beam 1.0 or newer, type in this command: \
-```sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh``` \
-If you have a T-Beam with an SX1262 chip, use this instead: \
-```sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh sx1262``` (only supported as of Stratux EU version v1.6r1-eu028)\
-If you have an older version, use this command: \
-```sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh 0.7```
+5. You should now see a promt like `pi@raspberrypi:~$`.  Depending on your specific T-Beam variant, run one of these commands:
+```
+sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh ogn-tracker-bin-tbeam07-sx1276.zip
+sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh ogn-tracker-bin-tbeam10-sx1262.zip
+sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh ogn-tracker-bin-tbeam10-sx1276.zip
+sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh ogn-tracker-bin-tbeam12-sx1276.zip
+sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh ogn-tracker-bin-tbeams3-sx1262-mtk.zip
+sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh ogn-tracker-bin-tbeams3-sx1262-ubx.zip
+```
 6. Once the process has finished, unplug the T-Beam and plug it back in (or unplug the Stratux and plug it back in. But the T-Beam should lose power once to ensure correct initialization)
 
 
