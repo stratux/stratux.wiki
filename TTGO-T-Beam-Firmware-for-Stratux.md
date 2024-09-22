@@ -27,27 +27,22 @@ Before proceeding, please check which version of the T-Beam you have. On the fro
 4. When promted for login data, enter "pi" as a login name and "raspberry" as the password
 5. You should now see a promt like `pi@raspberrypi:~$`.  Depending on your specific T-Beam variant, run one of these commands:
 ```
-sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh ogn-tracker-bin-tbeam07-sx1276.zip
-sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh ogn-tracker-bin-tbeam10-sx1262.zip
-sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh ogn-tracker-bin-tbeam10-sx1276.zip
-sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh ogn-tracker-bin-tbeam12-sx1276.zip
-sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh ogn-tracker-bin-tbeams3-sx1262-mtk.zip
-sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh ogn-tracker-bin-tbeams3-sx1262-ubx.zip
+sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh ogn-tracker-bin-tbeam07-sx1276
+sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh ogn-tracker-bin-tbeam10-sx1262
+sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh ogn-tracker-bin-tbeam10-sx1276
+sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh ogn-tracker-bin-tbeam12-sx1276
+sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh ogn-tracker-bin-tbeams3-sx1262-mtk
+sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh ogn-tracker-bin-tbeams3-sx1262-ubx
 ```
 6. Once the process has finished, unplug the T-Beam and plug it back in (or unplug the Stratux and plug it back in. But the T-Beam should lose power once to ensure correct initialization)
 
 
 ### Flashing from Linux
-1. Download the firmware depending on your T-Beam model from [here](https://github.com/b3nn0/stratux/raw/master/ogn/).
+1. Download the firmware from [here](https://github.com/b3nn0/stratux/raw/master/ogn/esp32-ogn-tracker-bin-10%2B.zip) if you have a T-Beam 1.0 or later, or [here](https://github.com/b3nn0/stratux/raw/master/ogn/esp32-ogn-tracker-bin-07.zip) if it is older than 1.0
 2. Make sure your T-Beam is plugged in via USB
 3. You have to be root to flash the firmware, run `sudo -s`
-4. Extract the zip package `unzip ogn-tracker-bin*.zip`
-5. Use esptool.py to flash:
-```
-python3 esptool.py --chip esp32 --port /dev/ttyUSB0 --baud 921600 --before default_reset --after hard_reset \
-    write_flash -u --flash_mode dio --flash_freq 40m --flash_size detect 0x1000 \
-    bootloader.bin 0x10000 firmware.bin 0x8000 partitions.bin
-```
+4. Extract the zip package `unzip esp32-ogn-tracker-bin*.zip`
+5. run `source flash_USB0.sh` to flash the firmware
 
 
 ### Flashing from Windows
