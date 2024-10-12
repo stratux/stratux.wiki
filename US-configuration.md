@@ -1,6 +1,5 @@
-The EU version is almost a complete super set of the US version. If you are flying in the US, you might still want to use the EU version as it contains a lot of new features and bug fixes.
-The only thing that is missing is support for OLED displays and RaspberryPis that are older than the 3B.
-For use in the US, you will want to change the configuration on the web interface:
+The EU version and the US version are virtually identical. The only real difference is, that the EU version shows a few more settings for DIYers, while the US version hides them for commerical units.
+Additionally, the default settings are slightly different (but can be adjusted manually).
 
 default setup for Europe Edition (Hardware Settings):
 * 978 MHz = off
@@ -12,7 +11,5 @@ setup for US:
 * 1090 MHz = on
 * 868 MHz  = **off**
 
-Note: this disables OGN traffic reception (rarely used in US) but enables 978 UAT reception instead
+Note: this disables OGN traffic reception (rarely used in US) but enables 978 UAT reception instead.
 
-As of version eu026, we also provide a ready-to-use pre-configured image for US. Typically, it is also uploaded to the cyoung/stratux releases page, but usually that comes a bit later.
-Note that this version is just the EU version with the above settings changed.
