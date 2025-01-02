@@ -105,7 +105,7 @@ On top of air2air Stratux traffic, SafeSky adds up 14 different traffic sources 
 
 More details here: https://github.com/b3nn0/stratux/wiki/SafeSky-integration
 
-# XCSoar
+# XCSoar, using FLARM-NMEA protocol
 
 ### Stratux Config
 - IP Address: 192.168.10.1
