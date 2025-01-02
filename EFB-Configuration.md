@@ -113,7 +113,7 @@ More details here: https://github.com/b3nn0/stratux/wiki/SafeSky-integration
 - Double Tap screen Config -> Devices
 - Choose for example F:
 - Edit 
-- Port Type: TCP Client
-- IP Address: 192.168.10.1
-- TCP Port: 2000
-- Driver: FLARM
+  - Port Type: TCP Client
+  - IP Address: 192.168.10.1 
+  - TCP Port: 2000
+  - Driver: FLARM
