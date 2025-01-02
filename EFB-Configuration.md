@@ -104,3 +104,16 @@ On top of air2air Stratux traffic, SafeSky adds up 14 different traffic sources 
 - If you want your Stratux collected traffic to be shared with the rest of the SafeSky pilot community, simply enable "Relay traffic"
 
 More details here: https://github.com/b3nn0/stratux/wiki/SafeSky-integration
+
+# XCSoar
+
+### Stratux Config
+- IP Address: 192.168.10.1
+### XCSoar Config
+- Double Tap screen Config -> Devices
+- Choose for example F:
+- Edit 
+- Port Type: TCP Client
+- IP Address: 192.168.10.1
+- TCP Port: 2000
+- Driver: FLARM
