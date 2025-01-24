@@ -54,4 +54,4 @@ The most recent positions are prioterised by default. Therefore, Stratux traffic
 
 ## A note for Android pilots:
 * On certain version, the phone will inform you that the wifi hotspot does not have any internet access, and will ask you if you want to route internet traffic to the GSM network. The answer is “Yes”
-* On other versions, this ability to route traffic is simply not possible. Therefore, you need to configure your Stratux to use "Wifi Direct": [Wifi Direct and Android mobile data while connected to Stratux](https://github.com/b3nn0/stratux/wiki/Wifi-Direct-and-Android-mobile-data-while-connected-to-Stratux)
+* On other versions, this ability to route traffic is simply not possible. Therefore, you need to configure your Stratux to use "Wifi Direct": [Wifi Direct and Android mobile data while connected to Stratux](https://github.com/stratux/stratux/wiki/Wifi-Direct-and-Android-mobile-data-while-connected-to-Stratux)

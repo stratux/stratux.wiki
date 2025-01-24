@@ -38,7 +38,7 @@ sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh ogn-tracker-bin-tbeams3-
 
 
 ### Flashing from Linux
-1. Download the respective firmware from [here](https://github.com/b3nn0/stratux/tree/master/ogn)
+1. Download the respective firmware from [here](https://github.com/stratux/stratux/tree/master/ogn)
 2. Make sure your T-Beam is plugged in via USB
 3. You have to be root to flash the firmware, run `sudo -s`
 4. Extract the zip package `unzip esp32-ogn-tracker-bin*.zip`
@@ -46,7 +46,7 @@ sudo /opt/stratux/ogn/install-ogntracker-firmware-pi.sh ogn-tracker-bin-tbeams3-
 
 
 ### Flashing from Windows
-1. Download the firmware from [here](https://github.com/b3nn0/stratux/raw/master/ogn/esp32-ogn-tracker-bin-10%2B.zip) if you have a T-Beam 1.0 or later, or [here](https://github.com/b3nn0/stratux/raw/master/ogn/esp32-ogn-tracker-bin-07.zip) if it is older than 1.0
+1. Download the firmware from [here](https://github.com/stratux/stratux/raw/master/ogn/esp32-ogn-tracker-bin-10%2B.zip) if you have a T-Beam 1.0 or later, or [here](https://github.com/stratux/stratux/raw/master/ogn/esp32-ogn-tracker-bin-07.zip) if it is older than 1.0
 2. Go to https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers to download the CP210x USB to UART bridge driver and install it ("Universal Windows Driver")
 3. Go to https://www.espressif.com/en/support/download/other-tools and download the "Flash Download Tools" and extract the package
 4. Extract the esp32-ogn-tracker-bin*.zip file

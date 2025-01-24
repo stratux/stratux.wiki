@@ -44,7 +44,7 @@ Please, correct me if I wrote something which is not correct.
 
 .
 
-**Multiple WiFi sticks** - [WiFi client mode](https://github.com/b3nn0/stratux/wiki/WiFi-client-mode)
+**Multiple WiFi sticks** - [WiFi client mode](https://github.com/stratux/stratux/wiki/WiFi-client-mode)
  - Raspberry Pi as passthrough for Internet data + inject Stratux data
  - permanently add the function, better if toggled via the interface.
 

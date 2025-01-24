@@ -9,12 +9,12 @@ The first two give you basic traffic reception capabilities, the third one also 
 
 Building a Stratux is typically fairly easy. Only build 3 requires some minor soldering. Build 1 and 2 are "plug and play".
 
-[Build example 1: For the not so tech savvy: A pre built unit or kit from e.g. Amazon](https://github.com/b3nn0/stratux/wiki/Build-example-1:-For-the-not-so-tech-savvy:-A-pre-built-unit-or-kit-from-e.g.-Amazon)
+[Build example 1: For the not so tech savvy: A pre built unit or kit from e.g. Amazon](https://github.com/stratux/stratux/wiki/Build-example-1:-For-the-not-so-tech-savvy:-A-pre-built-unit-or-kit-from-e.g.-Amazon)
 
-[Build example 2: For the advanced](https://github.com/b3nn0/stratux/wiki/Build-example-2:-For-the-advanced)
+[Build example 2: For the advanced](https://github.com/stratux/stratux/wiki/Build-example-2:-For-the-advanced)
 
-[Build example 3: Include transmission capabilities, so others can see you aswell](https://github.com/b3nn0/stratux/wiki/Build-example-3:-Include-transmission-capabilities,-so-others-can-see-you-as-well)
+[Build example 3: Include transmission capabilities, so others can see you aswell](https://github.com/stratux/stratux/wiki/Build-example-3:-Include-transmission-capabilities,-so-others-can-see-you-as-well)
 
 
 ### Other options
-There are plenty other devices that can be connected to your Stratux. See [Supported hardware list](https://github.com/b3nn0/stratux/wiki/Supported-Hardware).
+There are plenty other devices that can be connected to your Stratux. See [Supported hardware list](https://github.com/stratux/stratux/wiki/Supported-Hardware).

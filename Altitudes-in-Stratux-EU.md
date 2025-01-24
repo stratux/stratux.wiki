@@ -7,7 +7,7 @@ The first two are delivered by your GPS, the third one is delivered by your baro
 
 
 # The problem
-ADS-B Traffic usually delivers [barometric pressure altitude](https://github.com/b3nn0/stratux/wiki/Pressure-Sensor-(BMP280)) of the transponder, the various 868Mhz protocols usually deliver geoid or ellipsoid altitudes.
+ADS-B Traffic usually delivers [barometric pressure altitude](https://github.com/stratux/stratux/wiki/Pressure-Sensor-(BMP280)) of the transponder, the various 868Mhz protocols usually deliver geoid or ellipsoid altitudes.
 For the output from Stratux to the EFB, we require barometric altitude in case of GDL90 and MSL+Ellipsoid altitude in case of Flarm-NMEA.
 So to get a correct traffic representation on either protocol, we need to be able to convert between all combinations of different altitude measures.
 Note that the ellipsoidal altitude is a global truth that is easy to deal with.

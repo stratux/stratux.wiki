@@ -1,4 +1,4 @@
-The Stratux supports multiple ways to connect a pressure sensor (BMP280), for more precise traffic altitudes (see [here](https://github.com/b3nn0/stratux/wiki/Altitudes-in-Stratux-EU).
+The Stratux supports multiple ways to connect a pressure sensor (BMP280), for more precise traffic altitudes (see [here](https://github.com/stratux/stratux/wiki/Altitudes-in-Stratux-EU).
 The sensor can easily be found on various online shops, and usually comes on a small breakout board to make it easy to connect.
 
 1. You can connect the BMP280 to the Raspberry Pi i²c pins:

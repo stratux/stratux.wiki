@@ -103,7 +103,7 @@ On top of air2air Stratux traffic, SafeSky adds up 14 different traffic sources 
 - Under the "External traffic device", select "Stratux"
 - If you want your Stratux collected traffic to be shared with the rest of the SafeSky pilot community, simply enable "Relay traffic"
 
-More details here: https://github.com/b3nn0/stratux/wiki/SafeSky-integration
+More details here: https://github.com/stratux/stratux/wiki/SafeSky-integration
 
 # XCSoar, using FLARM-NMEA protocol
 
