@@ -1,5 +1,6 @@
 Since Stratux is an evolving open source project, there is no "one and only" Stratux.
-Stratux Europe Edition supports a variety of different accessories that can be mixed and matched freely.
+
+Stratux supports a variety of different accessories that can be mixed and matched freely.
 Compare it to a computer, where you would usually plug in all devices that suit your needs. E.g. a printer, a webcam, two screens, a surround sound system, ..., but you don't have to. Many of the devices you plug into a computer are optional, and the same applies to a Stratux.
 
 And just like a computer, you can always upgrade your Stratux down the line with more components.
