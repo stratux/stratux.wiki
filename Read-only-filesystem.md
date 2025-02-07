@@ -1,4 +1,4 @@
-Since Stratux Europe Edition 1.6r1-eu026, the root ext4 partition is mounted as read-only to _/overlay/robase_ and overlayfs is used to create a 250MB in-memory file system overlay, which is then mounted as _/_.
+Since Stratux 1.6r1-eu026, the root ext4 partition is mounted as read-only to _/overlay/robase_ and overlayfs is used to create a 250MB in-memory file system overlay, which is then mounted as _/_.
 
 This means that **any changes made to the root filesystem will be lost on reboot**. No writing to the Micro SD card will happen by default.
 
