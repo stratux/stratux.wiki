@@ -15,7 +15,7 @@ Parts, pre-built kits, or assembled Stratux units are listed on [Stratux.me](htt
 
 ### How to build it from parts
 
-This [document](http://products.stratux.me/casev2) has pictures showing the assembly process. For a youtube video go [here](https://www.youtube.com/watch?v=TaIbLiMtYt0). 
+This [document](http://products.stratux.me/casev2) has pictures showing the assembly process. For a youtube video go [here](https://www.youtube.com/watch?v=TaIbLiMtYt0). Note these documents are slightly out of date as we have created a new radio just for UAT. The difference is minor and these guides will still get you going.
 
 
 
