@@ -6,6 +6,17 @@ The image files located here are designed for the Raspberry pi 3B. The 2B is no 
 
 The 3B+/4B/5B will work with the latest versions of Stratux however they consume more power than the 3B. 
 
+## How do I power this thing
+
+Because Stratux uses a Raspberry pit the power is fed in via a USB plug. Older pi's use micro USB while newer ones support USB-C.
+
+Most people power it using a USB battery or from ships power via a power supply adapter to provide the 5 volts required.
+
+Buy a good quality battery that can supply at least 2.1 A. For capacity a normal build uses ~1A so you will need ~1 Ah of capacity for 
+every hour of runtime you would like.
+
+_Buy a good cable from a reputable brand._
+
 ## How do I view Stratux status? How do I change Stratux settings?
 
 Visit the status page by connecting to the Stratux Wifi hotspot and visiting http://192.168.10.1 in a browser. You can view status (traffic, weather, GPS, AHRS) and change configurations.
@@ -35,15 +46,15 @@ This is a common problem of all ADS-B in only equipped aircraft. If your aircraf
 
 ## How do I update the software?
 
-A photographic guide to the .sh update process is here. 
-
-http://imgur.com/a/sKsjt
-
 There are currently two ways to update Stratux. You can re image your SD card from an image or do a small update via .sh file.
 
 To re image your SD card you will need to download an image file usually it will look like this "stratux-v1.3b3-74909ada85.img.zip". This file is a .img file that has been compressed as a .zip file. You will need to extract the .img file from the .zip file and then you can write it to your SD card with the appropriate software for your computer (Etcher for windows or pi filler if you are using a MAC.)
 
 The other method often used for small updates is the .sh file. These small files contain a script along with the files that have been changed. You cannot install a .sh file from a device running iOS so you will need a computer running Windows or macOS to do this. You download the .sh update file and then connect to your Stratux web interface. You then go to settings and you will see a place to select a system update file, you select the .sh file you downloaded earlier and then select install system update file. Stratux will prompt you to wait 60 seconds and then to reconnect. 
+
+A photographic guide to the .sh update process is here. 
+
+http://imgur.com/a/sKsjt
 
 Sometimes after doing system updates the firmware version will appear to stay the same and this can be due to web browser caching. Check on a different web browser to confirm the update.
 
@@ -58,8 +69,7 @@ If you have a Stratux AHRS module connected, yes, full AHRS is working (as of so
 
 ## I have two SDRs and used tuned antennas.  How do I ensure Stratux uses the correct SDR for the antenna hooked up to it?
 
-***
-There is a script to automate this now. See [SDR Serials](https://github.com/cyoung/stratux/wiki/SDR-Serials)
+If you buy a radio kit from the Stratux store this is done for you. If you want to use two random SDR's they can be programmed via this script. See [SDR Serials](https://github.com/cyoung/stratux/wiki/SDR-Serials)
 
 ## I have dual SDRs.  My EFB says that all of the displayed traffic is from 978 MHz UAT, but the Stratux web interface is showing no 978 MHz UAT messages and a whole bunch of 1090 MHz ES messages.  What's up?
 
