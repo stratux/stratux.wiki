@@ -1,5 +1,7 @@
 There are a few EFIS's manufacturers who support GDL90 over RS-232 and Stratux can send data to them with some additional hardware. 
 
+Something to keep in mind with this option is that the USB ports on the pi are quite close together and it is not possible to have an internal GPS and the serial adapter in the standard Stratux case. Most people who pursue this option go with an externally mounted GPS and mount the Stratux where it is convenient to connect to the EFIS.
+
 For serial data to be output you will need a CP2102 based USB to serial adapter that supports RS-232 voltage levels(eg +15-15 volts). This adapter will need to be programmed with a product description of "Stratux Serialout" so that Stratux can tell what function it is supposed to do.
 To output Flarm-NMEA instead of GDL90, you can set the description to "Stratux Serialout NMEA".
 
