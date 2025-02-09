@@ -14,6 +14,8 @@ Join the [Stratux Discord chat](https://discord.gg/bM4XPG5s)
 
 [Building a Stratux](https://github.com/stratux/stratux/wiki/Building-Stratux)
 
+[Updating the Stratux software](https://github.com/stratux/stratux/wiki/Updating-Stratux-software)
+
 [Developing the Stratux software](https://github.com/stratux/stratux/wiki/Developing-Stratux)
 
 [Supported hardware](https://github.com/stratux/stratux/wiki/Supported-Hardware)
