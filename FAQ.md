@@ -58,6 +58,12 @@ http://imgur.com/a/sKsjt
 
 Sometimes after doing system updates the firmware version will appear to stay the same and this can be due to web browser caching. Check on a different web browser to confirm the update.
 
+## I read that I need to shut down the software before powering it off to prevent SD card corruption
+
+This is a thing of the past, most people simply unplug the power. Newer versions of Stratux implement a [read only file system.](https://github.com/stratux/stratux/wiki/Read-only-filesystem)
+
+However if you still feel the need or want to reboot it you can make links to do it. [Shutdown/reboot links](https://github.com/stratux/stratux/wiki/Shutdown-link-on--iOS-or-Android-home-screen)
+
 
 ## What GPS should I use?
 
