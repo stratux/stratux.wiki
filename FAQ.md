@@ -2,7 +2,7 @@ Hi! Please use your browser's search functionality to explore this page. Search 
 
 ## What version of Raspberry Pi is Stratux supported on?
 
-The image files located here are designed for the Raspberry pi 3B. The 2B is no longer supported, last functional release is [v023](https://github.com/b3nn0/stratux/releases/tag/v1.6r1-eu023) which is the last version before switching to 64 bit. The 2B will require a wifi adapter explicitly compatible with the Raspberry Pi (not just linux).
+The image files located here are designed for the Raspberry pi 3B. The 2B is no longer supported, last functional release is [v023](https://github.com/stratux/stratux/releases/tag/v1.6r1-eu023) which is the last version before switching to 64 bit. The 2B will require a wifi adapter explicitly compatible with the Raspberry Pi (not just linux).
 
 The 3B+/4B/5B will work with the latest versions of Stratux however they consume more power than the 3B. 
 
@@ -18,7 +18,7 @@ If you have a good power supply and the green led is off or blinking this genera
 
 The easy way to correct this is to reload the software by re imaging the SD card. If you are familiar with Linux you can connect to a monitor and see what is causing the problem.
 
-To re image your SD card you will need to download an image file usually it will look like this "[stratux-v1.6r1-eu028-32d5e58b-us.img.zip](https://github.com/cyoung/stratux/releases/download/v1.6r1-eu28-us/stratux-v1.6r1-eu028-32d5e58b-us.img.zip)". This file is a .img file that has been compressed as a .zip file. You will need to extract the .img file from the .zip file and then you can write it to your SD card with the appropriate software for your computer (Eetcher for windows or pi filler if you are using a MAC.)
+To re image your SD card you will need to download an image file usually it will look like this "[stratux-v1.6r1-eu028-32d5e58b-us.img.zip](https://github.com/stratux/stratux/releases/download/v1.6r1-eu28-us/stratux-v1.6r1-eu028-32d5e58b-us.img.zip)". This file is a .img file that has been compressed as a .zip file. You will need to extract the .img file from the .zip file and then you can write it to your SD card with the appropriate software for your computer (Eetcher for windows or pi filler if you are using a MAC.)
 
 You can find the latest software images here. 
 https://github.com/stratux/stratux/releases
@@ -41,7 +41,7 @@ http://imgur.com/a/sKsjt
 
 There are currently two ways to update Stratux. You can re image your SD card from an image or do a small update via .sh file.
 
-To re image your SD card you will need to download an image file usually it will look like this "stratux-v1.3b3-74909ada85.img.zip". This file is a .img file that has been compressed as a .zip file. You will need to extract the .img file from the .zip file and then you can write it to your SD card with the appropriate software for your computer (Eetcher for windows or pi filler if you are using a MAC.)
+To re image your SD card you will need to download an image file usually it will look like this "stratux-v1.3b3-74909ada85.img.zip". This file is a .img file that has been compressed as a .zip file. You will need to extract the .img file from the .zip file and then you can write it to your SD card with the appropriate software for your computer (Etcher for windows or pi filler if you are using a MAC.)
 
 The other method often used for small updates is the .sh file. These small files contain a script along with the files that have been changed. You cannot install a .sh file from a device running iOS so you will need a computer running Windows or macOS to do this. You download the .sh update file and then connect to your Stratux web interface. You then go to settings and you will see a place to select a system update file, you select the .sh file you downloaded earlier and then select install system update file. Stratux will prompt you to wait 60 seconds and then to reconnect. 
 
@@ -60,10 +60,6 @@ If you have a Stratux AHRS module connected, yes, full AHRS is working (as of so
 
 ***
 There is a script to automate this now. See [SDR Serials](https://github.com/cyoung/stratux/wiki/SDR-Serials)
-
-***
-
-[Read this for some background and updated information](https://github.com/cyoung/stratux/pull/279)
 
 ## I have dual SDRs.  My EFB says that all of the displayed traffic is from 978 MHz UAT, but the Stratux web interface is showing no 978 MHz UAT messages and a whole bunch of 1090 MHz ES messages.  What's up?
 
