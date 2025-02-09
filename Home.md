@@ -11,3 +11,11 @@ Join the [Stratux Discord chat](https://discord.gg/bM4XPG5s)
 **##Table of contents**
 
 [Frequently asked questions](https://github.com/stratux/stratux/wiki/FAQ) (No wifi, which pi, etc.)
+
+[Building a Stratux](https://github.com/stratux/stratux/wiki/Building-Stratux)
+
+[Developing the Stratux software](https://github.com/stratux/stratux/wiki/Developing-Stratux)
+
+[Supported hardware](https://github.com/stratux/stratux/wiki/Supported-Hardware)
+
+
