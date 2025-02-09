@@ -38,6 +38,12 @@ Here is a youtube video that shows the entire process. The links to Stratux.me a
 
 https://www.youtube.com/watch?v=fJmMdIvb8zE
 
+## Why does this software say EU when I am in the US. 
+
+The initial software was mostly written for the US market by [Chris Young](https://github.com/cyoung/). Over time he felt that the software was where it needed to be and no longer felt the need to update it. In the meantime [B3nn0](https://github.com/b3nn0) a software developer from Europe made his own branch that included extra features specific to the EU use case such as OGN reception/transmission. He also worked away at other improvements to the base software. Over time this branch became the main source of newer software updates. 
+
+All of the releases of the EU version include the same base functionality required in the US. The only difference is the settings which tell the software which frequencies to use. So whenever a new software release comes out it also included a version appended with -US, the only difference being the default settings. You can use which ever version you would like and change the settings as appropriate for your use case.
+
 ## Sometimes I see a traffic target that is following close behind me.
 
 This is known as a TIS-B shadow. It is caused by you flying into the hockey puck of an ADS-B out equipped aircraft. That aircraft lights up the ground towers and your radar return is uplinked so that they can see your non-equipped aircraft. What you are seeing is your own radar return that is slightly delayed. 
