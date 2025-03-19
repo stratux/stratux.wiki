@@ -1,4 +1,4 @@
-**## Welcome to the stratux wiki!**
+# Welcome to the stratux wiki!
 
 If you dont find the answers here
 
@@ -8,7 +8,7 @@ or
 
 Join the [Stratux Discord chat](https://discord.gg/bM4XPG5s)
 
-**##Table of contents**
+## Table of contents
 
 [Frequently asked questions](https://github.com/stratux/stratux/wiki/FAQ) (No wifi, which pi, etc.)
 
