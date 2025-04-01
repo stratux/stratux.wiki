@@ -52,6 +52,9 @@ Their own shop has high shipping rates but beitian GPS modules can be found on a
 ### Attaching a GPS module to the raspberry pi  
 You will find zillions of good instructions if you google ["wiring raspberry pi serial GPS"](https://www.google.com/search?q=raspberry+pi+serial+GPS+wiring). Use a bidirectional connection with 4 wires (VCC/5V, GND, TX, RX). If your module has more than 4 wires just use those 4 and leave the remaining unconnected. Remember to cross TX and RX. You have plenty of options for connecting the wires like soldering, crimping, jumper wires. Just keep in mind that any installation on an aircraft should be vibration resistant.
 
+If you use a Raspberry Pi 4, you will need to disable Bluetooth for Serial GPSs to work.
+Add ```dtoverlay=disable-bt``` to the ```/boot/firmware/config.txt``` to disable Bluetooth on the Pi. 
+
 ### Auto configuration of ublox GPS
 By default, stratux will try to autoconfigure your GPS device like so:  
 If you attach an usb GPS, the GPS type will be recognized by the udev system, for usb ublox devices the following values will be applied:  
