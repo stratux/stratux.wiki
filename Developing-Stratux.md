@@ -23,10 +23,13 @@ sudo -s
 apt install build-essential git
 cd /root
 git clone --recursive https://github.com/stratux/stratux.git
-wget https://golang.org/dl/go1.20.1.linux-arm64.tar.gz
-tar xzf go1.20.1.linux-arm64.tar.gz
-rm go1.20.1.linux-arm64.tar.gz
+wget https://golang.org/dl/go1.25.3.linux-arm64.tar.gz
+tar xzf go1.25.3.linux-arm64.tar.gz
+rm go1.25.3.linux-arm64.tar.gz
+export PATH=$PATH:/root/go/bin
 ```
+Reboot your Raspberry Pi.
+
 Afterwards, install Visual Studio Code on your PC, and additionally install and configure the VSCode Remote-SSH Extension: https://code.visualstudio.com/docs/remote/ssh
 When done, connect to the RPi as root via Visual Studio Code.
 Then click `File->Open Folder` and type in `/root/stratux`.
