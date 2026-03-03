@@ -1,28 +1,69 @@
-With additional hardware it is possible to send out serial data with additional hardware.
+# Serial Data Output for EFIS Systems
 
-There are a few EFIS's manufacturers who support GDL90 over RS-232 and Stratux can send data to them with some additional hardware. 
+Stratux can output traffic and GPS data over a serial connection to EFIS systems that support serial input. Two protocols are available:
 
-Something to keep in mind with this option is that the USB ports on the pi are quite close together and it is not possible to have an internal GPS and the serial adapter in the standard Stratux case. Most people who pursue this option go with an externally mounted GPS and mount the Stratux where it is convenient to connect to the EFIS.
+| Protocol | Interface string to program | Typical use |
+|---|---|---|
+| GDL90 | `Stratux Serialout` | Dynon SkyView, Advanced Flight Systems, some Garmin units |
+| FLARM-NMEA | `Stratux Serialout NMEA` | SkyDemon, XCSoar, LX Nav, most glider instruments |
 
-For serial data to be output you will need a CP2102 based USB to serial adapter that supports RS-232 voltage levels(eg +15-15 volts). This adapter will need to be programmed with a product description of "Stratux Serialout" so that Stratux can tell what function it is supposed to do.
+Check your EFIS documentation to confirm which protocol and baud rate it expects.
 
-To output Flarm-NMEA instead of GDL90, you can set the description to "Stratux Serialout NMEA".
+---
 
-Preprogrammed USB serial adapters are available from the Stratux store on amazon https://www.amazon.com/dp/B01N7RNFRJ/
+## Hardware Options
 
-This programming can be done on the pi if you are comfortable downloading and installing a utility. 
-http://github.com/DiUS/cp210x-cfg is the required utility. Once that software is installed you plug the USB serial adapter in and run sudo ./cp210x-cfg -N "Stratux Serialout"
+### Option 1: USB Serial Adapter (most common)
 
-If you are not comfortable doing that there is a windows utility that can do the same thing. 
-Download and install https://www.silabs.com/documents/public/software/CP210x_Windows.exe
-Inside of the folder that is installed is a file called CP21xxCustomizationUtility.exe run that and then you can edit the product description. Afterwards simply hit program device to save the settings.
+A USB-to-serial adapter programmed with the correct interface string is the standard approach. Any adapter based on the **CP2102** (Silicon Labs) chipset will work. Pre-programmed adapters are available from the Stratux store: [https://www.amazon.com/dp/B01N7RNFRJ/](https://www.amazon.com/dp/B01N7RNFRJ/)
 
-The serial adaptor has many pins but the ones we want to use are 232T and GND. 232T is connected to the serial in port on your EFIS and GND is connected to a system ground. 
+**Voltage levels:** Check your EFIS serial input specification before choosing an adapter. Some EFIS units require full RS-232 voltage levels (±12–15V); others accept TTL (3.3V or 5V). Make sure your adapter matches.
 
-The switches on the serial adaptor should be configured as such.
-Switch 1 to ON
-Switch 2 to OFF
+**USB port note:** The USB ports on the Raspberry Pi are close together. If you are using an internal GPS and two SDR dongles, there may not be a free port. Most users pursuing serial output use an externally mounted GPS to free up a USB port, or use the I²C option below.
 
-The switch marked 232-285 should be towards the edge of the board. 
+#### Programming the adapter
 
-Once you have Stratux up and running you should set the baud rate to match the rate set in your EFIS. Once you have basic communications up and running you should increase the speed on both the EFIS and Stratux to the highest rate available to the EFIS.
+**On Linux / Raspberry Pi:**
+
+The [cp210x-cfg](http://github.com/DiUS/cp210x-cfg) utility can program the adapter directly on the Pi:
+
+```bash
+sudo ./cp210x-cfg -N "Stratux Serialout"
+# or for FLARM-NMEA:
+sudo ./cp210x-cfg -N "Stratux Serialout NMEA"
+```
+
+**On Windows:**
+
+Download and install the SiLabs CP210x customization utility from:
+[https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers)
+
+Run `CP21xxCustomizationUtility.exe`, edit the Product Description field, and click "Program Device."
+
+#### Wiring
+
+On the adapter, connect:
+- **232T** → serial input on your EFIS
+- **GND** → system ground
+
+Switch settings (for the standard CP2102 adapter from the Stratux store):
+- Switch 1: **ON**
+- Switch 2: **OFF**
+- The switch marked `232-285` should be towards the edge of the board.
+
+---
+
+### Option 2: I²C Serial Adapter (SC16IS752)
+
+If all USB ports are occupied (e.g. GPS + dual SDRs), you can add serial output via an **SC16IS752** I²C-to-dual-UART bridge chip. Stratux automatically detects this chip on the I²C bus and exposes it as:
+
+- `/dev/serialout_nmea1` — first UART (FLARM-NMEA output)
+- `/dev/serialout_nmea2` — second UART (FLARM-NMEA output)
+
+No USB port or interface string programming is required — Stratux identifies the chip by its I²C address. Connect the SC16IS752 breakout board to the Raspberry Pi I²C pins (SDA/SCL/VCC/GND) and wire the UART TX and GND pins to your EFIS serial input.
+
+---
+
+## Baud Rate
+
+Stratux defaults to **38400 baud** for newly detected serial outputs. Set the baud rate in the Stratux web interface (Settings page) to match what your EFIS expects. Once basic communication is confirmed, increase to the highest rate your EFIS supports for best performance.
