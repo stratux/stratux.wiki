@@ -1,5 +1,3 @@
-# Updating Stratux Software
-
 ## Full Image Re-flash (recommended for major version upgrades)
 
 The most reliable way to update Stratux is to re-flash the SD card with the latest image.
