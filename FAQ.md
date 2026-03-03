@@ -29,7 +29,7 @@ If you have a good power supply and the green led is off or blinking this genera
 
 The easy way to correct this is to reload the software by re imaging the SD card. If you are familiar with Linux you can connect to a monitor and see what is causing the problem.
 
-To re image your SD card you will need to download an image file usually it will look like this "[stratux-v1.6r1-eu028-32d5e58b-us.img.zip](https://github.com/stratux/stratux/releases/download/v1.6r1-eu28-us/stratux-v1.6r1-eu028-32d5e58b-us.img.zip)". This file is a .img file that has been compressed as a .zip file. You will need to extract the .img file from the .zip file and then you can write it to your SD card with the appropriate software for your computer (Eetcher for windows or pi filler if you are using a MAC.)
+To re image your SD card you will need to download an image file usually it will look like this "[stratux-v1.6r1-eu028-32d5e58b-us.img.zip](https://github.com/stratux/stratux/releases/download/v1.6r1-eu28-us/stratux-v1.6r1-eu028-32d5e58b-us.img.zip)". This file is a .img file that has been compressed as a .zip file. You will need to extract the .img file from the .zip file and then you can write it to your SD card with the appropriate software for your computer ([Raspberry Pi Imager](https://www.raspberrypi.com/software/) (recommended, available for Windows/Mac/Linux and handles unzipping automatically), or Balena Etcher.)
 
 You can find the latest software images here. 
 https://github.com/stratux/stratux/releases
@@ -39,6 +39,8 @@ Here is a youtube video that shows the entire process. The links to Stratux.me a
 https://www.youtube.com/watch?v=fJmMdIvb8zE
 
 ## Why does this software say EU when I am in the US. 
+
+As of Version 2.0 this section has become less relevant as the software asks you which region you are in and sets things up accordingly.
 
 The initial software was mostly written for the US market by [Chris Young](https://github.com/cyoung/). Over time he felt that the software was where it needed to be and no longer felt the need to update it. In the meantime [B3nn0](https://github.com/b3nn0) a software developer from Europe made his own branch that included extra features specific to the EU use case such as OGN reception/transmission. He also worked away at other improvements to the base software. Over time this branch became the main source of newer software updates. 
 
@@ -54,7 +56,7 @@ This is a common problem of all ADS-B in only equipped aircraft. If your aircraf
 
 There are currently two ways to update Stratux. You can re image your SD card from an image or do a small update via .sh file.
 
-To re image your SD card you will need to download an image file usually it will look like this "stratux-v1.3b3-74909ada85.img.zip". This file is a .img file that has been compressed as a .zip file. You will need to extract the .img file from the .zip file and then you can write it to your SD card with the appropriate software for your computer (Etcher for windows or pi filler if you are using a MAC.)
+To re image your SD card you will need to download an image file usually it will look like this "stratux-v1.3b3-74909ada85.img.zip". This file is a .img file that has been compressed as a .zip file. You will need to extract the .img file from the .zip file and then you can write it to your SD card with the appropriate software for your computer ([Raspberry Pi Imager](https://www.raspberrypi.com/software/) (recommended, available for Windows/Mac/Linux and handles unzipping automatically), or Balena Etcher.)
 
 The other method often used for small updates is the .sh file. These small files contain a script along with the files that have been changed. You cannot install a .sh file from a device running iOS so you will need a computer running Windows or macOS to do this. You download the .sh update file and then connect to your Stratux web interface. You then go to settings and you will see a place to select a system update file, you select the .sh file you downloaded earlier and then select install system update file. Stratux will prompt you to wait 60 seconds and then to reconnect. 
 
@@ -81,7 +83,7 @@ If you have a Stratux AHRS module connected, yes, full AHRS is working (as of so
 
 ## I have two SDRs and used tuned antennas.  How do I ensure Stratux uses the correct SDR for the antenna hooked up to it?
 
-If you buy a radio kit from the Stratux store this is done for you. If you want to use two random SDR's they can be programmed via this script. See [SDR Serials](https://github.com/cyoung/stratux/wiki/SDR-Serials)
+If you buy a radio kit from the Stratux store this is done for you. If you want to use two random SDR's they can be programmed via this script. See [SDR Serials](https://github.com/stratux/stratux/wiki/SDR-Serials)
 
 ## I have dual SDRs.  My EFB says that all of the displayed traffic is from 978 MHz UAT, but the Stratux web interface is showing no 978 MHz UAT messages and a whole bunch of 1090 MHz ES messages.  What's up?
 
