@@ -16,37 +16,14 @@ Please, correct me if I wrote something which is not correct.
 
 .
 
-**Shutdown & Reboot:**
-- support for a physical push switch (not to cut power, but to issue the shutdown command)
-- already there - please [see the following](https://github.com/alexanderdross/stratux/wiki/physical-shutdown-switch-for-Stratux-Flarm)
-
 .
 
 **Support new Sensors**
-- support of the new BMP388 pressure sensor - newer generation than BMP280
 - support of AHRS GY- BNO080 sensor
 - support of CCS811 CO2 gas sensor
 
 .
 
-**Explanation/Help menus**
-- Improve explanation/help menus, especially regarding EU-specific functions and toggle buttons action.
-- what are those sources marked with only a letter "e"?
-
-.
-
-**Stat. page:**
-- Useful/interesting to have access to some graphs regarding the Rpi status, particularly regarding Temperature and fan operation.
-- Something along the line of:
-  - [collectd](https://collectd.org/)
-  - [ADS-B Receiver](https://github.com/jprochazka/adsb-receiver/wiki/Performance-Graphs)
-  - [RPi Monitor](https://github.com/XavierBerger/RPi-Monitor)
-
-.
-
-**Multiple WiFi sticks** - [WiFi client mode](https://github.com/stratux/stratux/wiki/WiFi-client-mode)
- - Raspberry Pi as passthrough for Internet data + inject Stratux data
- - permanently add the function, better if toggled via the interface.
 
 **There is a relatively new device from down under: BerryGPS/IMU V4. https://ozzmaker.com/berrygps-berrygps-imu-quick-start-guide/ **
  - This device incorporates a magnetometer with AHRS and GPS, and can deliver all of the data over SPI
