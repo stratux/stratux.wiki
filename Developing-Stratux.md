@@ -11,7 +11,10 @@ Working locally on a Linux machine is a bit harder to set up and requires some c
 
 As of Stratux-EU 025, we recommend working remotely on the Pi, preferably a Pi4.
 
+
 ## Remote Setup
+Install an existing Stratux image on your SD card
+
 To work remotely on the PI, first, **make sure your Stratux is connected to the internet**. You will also have to **Enable persistent logging on the web interface** to make sure that the file system of the PI is writable.
 
 Additionally, keep in mind that the PI's CPU is clocked down by default in the Stratux image to save some power. This makes compiling stuff extremely slow. Therefore it is recommended to remove/comment the *_freq lines in /boot/config.txt (or /boot/firmware/config.txt starting with bookworm) and restarting it.
@@ -20,13 +23,30 @@ Then connect to it via Putty/SSH and set a root password (`sudo passwd`).
 Now clone the Stratux repository and install some dependencies/go:
 ```bash
 sudo -s
+
+Change /etc/initramfs-tools/initramfs.conf to say MODULES=most
 apt install build-essential git
+apt install pkg-config
+apt install libncurses-dev
+apt install libusb-1.0-0-dev
+
 cd /root
 git clone --recursive https://github.com/stratux/stratux.git
 wget https://golang.org/dl/go1.25.3.linux-arm64.tar.gz
 tar xzf go1.25.3.linux-arm64.tar.gz
 rm go1.25.3.linux-arm64.tar.gz
 export PATH=$PATH:/root/go/bin
+
+Make sure the right version of rtl-sdr is installed with 
+Apt policy rtl-sdr librtlsdr0
+You need 2.0.2-2
+wget https://github.com/stratux/rtlsdr/releases/download/v1.0/rtl-sdr_2.0.2-2_arm64.deb
+dpkg -i rtl-sdr_2.0.2-2_arm64.deb
+
+You also need the .h files so you need to install the dev package
+wget https://github.com/stratux/rtlsdr/releases/download/v1.0/librtlsdr-dev_2.0.2-2_arm64.deb
+dpkg -i librtlsdr-dev_2.0.2-2_arm64.deb
+
 ```
 Reboot your Raspberry Pi.
 
