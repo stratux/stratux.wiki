@@ -38,8 +38,8 @@ rm go1.25.3.linux-arm64.tar.gz
 export PATH=$PATH:/root/go/bin
 
 Make sure the right version of rtl-sdr is installed with 
-Apt policy rtl-sdr librtlsdr0
-You need 2.0.2-2
+apt policy rtl-sdr librtlsdr0
+You need 2.0.2-2. Run the following two commands to get what you need
 wget https://github.com/stratux/rtlsdr/releases/download/v1.0/rtl-sdr_2.0.2-2_arm64.deb
 dpkg -i rtl-sdr_2.0.2-2_arm64.deb
 
