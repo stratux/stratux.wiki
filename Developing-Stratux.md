@@ -24,7 +24,7 @@ Now clone the Stratux repository and install some dependencies/go:
 ```bash
 sudo -s
 
-Change /etc/initramfs-tools/initramfs.conf to say MODULES=most
+#Change /etc/initramfs-tools/initramfs.conf to say MODULES=most
 apt install build-essential git
 apt install pkg-config
 apt install libncurses-dev
@@ -37,13 +37,13 @@ tar xzf go1.25.3.linux-arm64.tar.gz
 rm go1.25.3.linux-arm64.tar.gz
 export PATH=$PATH:/root/go/bin
 
-Make sure the right version of rtl-sdr is installed with 
+#Make sure the right version of rtl-sdr is installed with 
 apt policy rtl-sdr librtlsdr0
-You need 2.0.2-2. Run the following two commands to get what you need
+#You need 2.0.2-2. Run the following two commands to get what you need
 wget https://github.com/stratux/rtlsdr/releases/download/v1.0/rtl-sdr_2.0.2-2_arm64.deb
 dpkg -i rtl-sdr_2.0.2-2_arm64.deb
 
-You also need the .h files so you need to install the dev package
+#You also need the .h files so you need to install the dev package
 wget https://github.com/stratux/rtlsdr/releases/download/v1.0/librtlsdr-dev_2.0.2-2_arm64.deb
 dpkg -i librtlsdr-dev_2.0.2-2_arm64.deb
 
