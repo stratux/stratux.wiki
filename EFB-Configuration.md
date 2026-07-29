@@ -117,3 +117,16 @@ More details here: https://github.com/stratux/stratux/wiki/SafeSky-integration
   - IP Address: 192.168.10.1 
   - TCP Port: 2000
   - Driver: FLARM
+
+# DroneScan Pro: Drone Detector, using GDL90 protocol
+
+Android. Displays Stratux ADS-B traffic and Remote ID drone broadcasts
+on the same map. Free on Google Play.
+
+## Stratux config
+
+Default configuration, no changes required.it may need to check inside app there is preference page . scroll down there is ADS-B  section turn the toggle switch on 
+
+## DroneScan Pro config
+
+Connect the phone to the "stratux" Wi-Fi network.
