@@ -123,7 +123,8 @@ More details here: https://github.com/stratux/stratux/wiki/SafeSky-integration
 Android. Displays Stratux ADS-B traffic and Remote ID drone broadcasts
 on the same map. 
 Free on Google Play store.
-link : [DroneScan Pro: Drone Detector](https://play.google.com/store/apps/details?id=pro.dronescan.app)
+Play store link : [DroneScan Pro: Drone Detector](https://play.google.com/store/apps/details?id=pro.dronescan.app)
+website: [DroneScan pro ](https://dronescan.pro/)
 ## Stratux config
 
 Default configuration, no changes required.it may need to check inside app there is preference page . scroll down there is ADS-B  section turn the toggle switch on 
