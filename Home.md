@@ -22,6 +22,6 @@ Join the [Stratux Discord chat](https://discord.gg/bM4XPG5s)
 
 [All about AHRS](https://github.com/stratux/stratux/wiki/All-about-AHRS)
 
-[Serial data output for EFIS's](https://github.com/stratux/stratux/wiki/Serial-data-output-for-EFIS's)
+[Serial data output for EFIS's](https://github.com/stratux/stratux/wiki/Serial-data-output-(EFIS-and-NMEA))
 
 
